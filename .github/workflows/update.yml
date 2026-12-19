@@ -1,0 +1,44 @@
+name: Update calendars
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: calendars
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest test_calendars
+      # Any doubt stops here: the published file stays as it was, and GitHub emails the owner.
+      - run: python3 calendars.py fetch "$RUNNER_TEMP/raw"
+      - run: python3 calendars.py build "$RUNNER_TEMP/raw" site/calendars.json
+      - run: python3 calendars.py check site/calendars.json
+      - name: Commit the new dates
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/calendars.json
+          git diff --cached --quiet || { git commit -m "Update calendars"; git push; }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,76 @@
+code	source	public	url	local	missing	indicative	checked	en	fr	de	it	es	pt-PT
+CH-AG	oh:CH-AG	CH-AG	https://www.ag.ch	winter		yes	2026-12-19	Aargau	Argovie	Aargau	Argovia	Argovia	Argóvia
+CH-AI	oh:CH-AI,CH-AI-AP	CH-AI,CH-AI-AP	https://www.ai.ch/themen/bildung/eltern-und-schule/ferienplan				2026-12-19	Appenzell Innerrhoden	Appenzell Rhodes-Intérieures	Appenzell Innerrhoden	Appenzello Interno	Appenzell Rodas Interiores	Appenzell Rodes Interior
+CH-AI-OB	oh:CH-AI,CH-AI-OB	CH-AI,CH-AI-OB	https://www.ai.ch/themen/bildung/eltern-und-schule/ferienplan				2026-12-19	Appenzell Innerrhoden (Oberegg)	Appenzell Rhodes-Intérieures (Oberegg)	Appenzell Innerrhoden (Oberegg)	Appenzello Interno (Oberegg)	Appenzell Rodas Interiores (Oberegg)	Appenzell Rodes Interior (Oberegg)
+CH-AR	oh:CH-AR	CH-AR	https://ar.ch	winter		yes	2026-12-19	Appenzell Ausserrhoden	Appenzell Rhodes-Extérieures	Appenzell Ausserrhoden	Appenzello Esterno	Appenzell Rodas Exteriores	Appenzell Rodes Exterior
+CH-BE-BI	manual	CH-BE	https://www.akvb-gemeinden.bkd.be.ch/de/start/organisation-finanzierung/schulorganisation/schulferienplanung.html	winter			2026-12-19	Bern (Biel and nearby)	Berne (Bienne et environs)	Bern (Biel und Umgebung)	Berna (Bienna e dintorni)	Berna (Biel y alrededores)	Berna (Biel e arredores)
+CH-BE-DE	manual	CH-BE	https://www.akvb-gemeinden.bkd.be.ch/de/start/organisation-finanzierung/schulorganisation/schulferienplanung.html	winter			2026-12-19	Bern (German-speaking)	Berne (partie germanophone)	Bern (deutschsprachig)	Berna (parte germanofona)	Berna (parte germanófona)	Berna (parte germanófona)
+CH-BE-FR	manual	CH-BE	https://www.akvb-gemeinden.bkd.be.ch/de/start/organisation-finanzierung/schulorganisation/schulferienplanung.html	winter			2026-12-19	Bern (French-speaking)	Berne (partie francophone)	Bern (französischsprachig)	Berna (parte francofona)	Berna (parte francófona)	Berna (parte francófona)
+CH-BL	manual	CH-BL	https://www.baselland.ch				2026-12-19	Basel-Landschaft	Bâle-Campagne	Basel-Landschaft	Basilea Campagna	Basilea-Campiña	Basileia-Campo
+CH-BS	manual	CH-BS	https://data.bs.ch/explore/dataset/100397/				2026-12-19	Basel-Stadt	Bâle-Ville	Basel-Stadt	Basilea Città	Basilea-Ciudad	Basileia-Cidade
+CH-FR	manual	CH-FR	https://www.fr.ch/dfac/vacances-scolaires				2026-12-19	Fribourg	Fribourg	Freiburg	Friburgo	Friburgo	Friburgo
+CH-FR-KE	manual	CH-FR,CH-FR-LA-KE	https://www.fr.ch/dfac/vacances-scolaires				2026-12-19	Fribourg (Kerzers)	Fribourg (Chiètres)	Freiburg (Kerzers)	Friburgo (Kerzers)	Friburgo (Kerzers)	Friburgo (Kerzers)
+CH-GE	oh:CH-GE	CH-GE	https://www.ge.ch/vacances-scolaires-jours-feries				2026-12-19	Geneva	Genève	Genf	Ginevra	Ginebra	Genebra
+CH-GL	manual	CH-GL	https://www.gl.ch				2026-12-19	Glarus	Glaris	Glarus	Glarona	Glaris	Glarus
+CH-GR	oh:CH-GR-PS	CH-GR	https://www.gr.ch/DE/institutionen/verwaltung/ekud/avs/Schulbetrieb/schulorganisation/Seiten/Schulbetrieb.aspx	winter,spring,summer		yes	2026-12-19	Graubünden	Grisons	Graubünden	Grigioni	Grisones	Grisões
+CH-GR-MS	oh:CH-GR-MS	CH-GR,CH-GR-MS	https://www.gr.ch/DE/institutionen/verwaltung/ekud/avs/Schulbetrieb/schulorganisation/Seiten/Schulbetrieb.aspx	winter,spring,summer		yes	2026-12-19	Graubünden (Moesa)	Grisons (Moesa)	Graubünden (Moesa)	Grigioni (Moesa)	Grisones (Moesa)	Grisões (Moesa)
+CH-JU	manual	CH-JU	https://www.jura.ch/fr/Autorites/Administration/DFNS/SEN/Vacances-scolaires/Vacances-scolaires.html				2026-12-19	Jura	Jura	Jura	Giura	Jura	Jura
+CH-LU	manual	CH-LU	https://volksschulbildung.lu.ch				2026-12-19	Lucerne	Lucerne	Luzern	Lucerna	Lucerna	Lucerna
+CH-NE	manual	CH-NE	https://www.ne.ch				2026-12-19	Neuchâtel	Neuchâtel	Neuenburg	Neuchâtel	Neuchâtel	Neuchâtel
+CH-NW	manual	CH-NW	https://www.nw.ch				2026-12-19	Nidwalden	Nidwald	Nidwalden	Nidvaldo	Nidwalden	Nidwalden
+CH-OW	manual	CH-OW	https://www.ow.ch				2026-12-19	Obwalden	Obwald	Obwalden	Obvaldo	Obwalden	Obwalden
+CH-OW-EN	manual	CH-OW,CH-OW-EN	https://www.ow.ch				2026-12-19	Obwalden (Engelberg)	Obwald (Engelberg)	Obwalden (Engelberg)	Obvaldo (Engelberg)	Obwalden (Engelberg)	Obwalden (Engelberg)
+CH-SG	oh:CH-SG	CH-SG	https://www.sg.ch/bildung-sport/volksschule/aus-dem-amt/ferienplan.html	winter			2026-12-19	St. Gallen	Saint-Gall	St. Gallen	San Gallo	San Galo	São Galo
+CH-SH	manual	CH-SH	https://schule.sh.ch				2026-12-19	Schaffhausen	Schaffhouse	Schaffhausen	Sciaffusa	Schaffhausen	Schaffhausen
+CH-SO	manual	CH-SO	https://so.ch/verwaltung/departement-fuer-bildung-kultur-und-sport/volksschulamt/aktuell/ferienplan/			yes	2026-12-19	Solothurn	Soleure	Solothurn	Soletta	Soleura	Soleura
+CH-SZ-ES	manual	CH-SZ,CH-SZ-ES	https://www.sz.ch			yes	2026-12-19	Schwyz (Einsiedeln)	Schwytz (Einsiedeln)	Schwyz (Einsiedeln)	Svitto (Einsiedeln)	Schwyz (Einsiedeln)	Schwyz (Einsiedeln)
+CH-SZ-GS	manual	CH-SZ,CH-SZ-GS	https://www.sz.ch			yes	2026-12-19	Schwyz (Gersau)	Schwytz (Gersau)	Schwyz (Gersau)	Svitto (Gersau)	Schwyz (Gersau)	Schwyz (Gersau)
+CH-SZ-HO	manual	CH-SZ,CH-SZ-HO	https://www.sz.ch			yes	2026-12-19	Schwyz (Höfe)	Schwytz (Höfe)	Schwyz (Höfe)	Svitto (Höfe)	Schwyz (Höfe)	Schwyz (Höfe)
+CH-SZ-KN	manual	CH-SZ,CH-SZ-KN	https://www.sz.ch			yes	2026-12-19	Schwyz (Küssnacht)	Schwytz (Küssnacht)	Schwyz (Küssnacht)	Svitto (Küssnacht)	Schwyz (Küssnacht)	Schwyz (Küssnacht)
+CH-SZ-MA	manual	CH-SZ,CH-SZ-MA	https://www.sz.ch			yes	2026-12-19	Schwyz (March)	Schwytz (March)	Schwyz (March)	Svitto (March)	Schwyz (March)	Schwyz (March)
+CH-SZ-SZ	manual	CH-SZ,CH-SZ-SZ	https://www.sz.ch			yes	2026-12-19	Schwyz (Schwyz)	Schwytz (Schwyz)	Schwyz (Schwyz)	Svitto (Schwyz)	Schwyz (Schwyz)	Schwyz (Schwyz)
+CH-TG	manual	CH-TG	https://av.tg.ch				2026-12-19	Thurgau	Thurgovie	Thurgau	Turgovia	Turgovia	Turgóvia
+CH-TI	manual	CH-TI	https://www4.ti.ch				2026-12-19	Ticino	Tessin	Tessin	Ticino	Tesino	Ticino
+CH-UR	manual	CH-UR	https://www.ur.ch			yes	2026-12-19	Uri	Uri	Uri	Uri	Uri	Uri
+CH-VD	manual	CH-VD	https://www.vd.ch				2026-12-19	Vaud	Vaud	Waadt	Vaud	Vaud	Vaud
+CH-VS-DE	manual	CH-VS	https://www.vs.ch			yes	2026-12-19	Valais (Upper Valais)	Valais (Haut-Valais)	Wallis (Oberwallis)	Vallese (Alto Vallese)	Valais (Alto Valais)	Valais (Alto Valais)
+CH-VS-FR	manual	CH-VS	https://www.vs.ch			yes	2026-12-19	Valais (French-speaking)	Valais (partie francophone)	Wallis (französischsprachig)	Vallese (parte francofona)	Valais (parte francófona)	Valais (parte francófona)
+CH-VS-TO	manual	CH-VS	https://www.vs.ch			yes	2026-12-19	Valais (Upper Valais, resorts)	Valais (Haut-Valais, stations)	Wallis (Oberwallis, Tourismusorte)	Vallese (Alto Vallese, località turistiche)	Valais (Alto Valais, estaciones)	Valais (Alto Valais, estâncias)
+CH-ZG	manual	CH-ZG	https://zg.ch/schulferien				2026-12-19	Zug	Zoug	Zug	Zugo	Zug	Zug
+CH-ZH	oh:CH-ZH	CH-ZH	https://www.zh.ch/de/bildung/bildungssystem/schulferien.html	winter		yes	2026-12-19	Zurich	Zurich	Zürich	Zurigo	Zúrich	Zurique
+DE-BB	oh:DE-BB	DE-BB	https://www.kmk.org/service/ferien.html				2026-12-19	Brandenburg	Brandebourg	Brandenburg	Brandeburgo	Brandeburgo	Brandemburgo
+DE-BE	oh:DE-BE	DE-BE	https://www.kmk.org/service/ferien.html				2026-12-19	Berlin	Berlin	Berlin	Berlino	Berlín	Berlim
+DE-BW	oh:DE-BW	DE-BW	https://www.kmk.org/service/ferien.html				2026-12-19	Baden-Württemberg	Bade-Wurtemberg	Baden-Württemberg	Baden-Württemberg	Baden-Württemberg	Baden-Vurtemberga
+DE-BY	oh:DE-BY	DE-BY	https://www.kmk.org/service/ferien.html				2026-12-19	Bavaria	Bavière	Bayern	Baviera	Baviera	Baviera
+DE-HB	oh:DE-HB	DE-HB	https://www.kmk.org/service/ferien.html				2026-12-19	Bremen	Brême	Bremen	Brema	Bremen	Bremen
+DE-HE	oh:DE-HE	DE-HE	https://www.kmk.org/service/ferien.html				2026-12-19	Hesse	Hesse	Hessen	Assia	Hesse	Hesse
+DE-HH	oh:DE-HH	DE-HH	https://www.kmk.org/service/ferien.html				2026-12-19	Hamburg	Hambourg	Hamburg	Amburgo	Hamburgo	Hamburgo
+DE-MV	oh:DE-MV	DE-MV	https://www.kmk.org/service/ferien.html				2026-12-19	Mecklenburg-Western Pomerania	Mecklembourg-Poméranie-Occidentale	Mecklenburg-Vorpommern	Meclemburgo-Pomerania Anteriore	Mecklemburgo-Pomerania Occidental	Meclemburgo-Pomerânia Ocidental
+DE-NI	oh:DE-NI	DE-NI	https://www.kmk.org/service/ferien.html				2026-12-19	Lower Saxony	Basse-Saxe	Niedersachsen	Bassa Sassonia	Baja Sajonia	Baixa Saxónia
+DE-NW	oh:DE-NW	DE-NW	https://www.kmk.org/service/ferien.html				2026-12-19	North Rhine-Westphalia	Rhénanie-du-Nord-Westphalie	Nordrhein-Westfalen	Renania Settentrionale-Vestfalia	Renania del Norte-Westfalia	Renânia do Norte-Vestefália
+DE-RP	oh:DE-RP	DE-RP	https://www.kmk.org/service/ferien.html				2026-12-19	Rhineland-Palatinate	Rhénanie-Palatinat	Rheinland-Pfalz	Renania-Palatinato	Renania-Palatinado	Renânia-Palatinado
+DE-SH	oh:DE-SH	DE-SH	https://www.kmk.org/service/ferien.html				2026-12-19	Schleswig-Holstein	Schleswig-Holstein	Schleswig-Holstein	Schleswig-Holstein	Schleswig-Holstein	Schleswig-Holstein
+DE-SH-IN	oh:DE-SH;variant=Inseln	DE-SH	https://www.kmk.org/service/ferien.html				2026-12-19	Schleswig-Holstein (islands and Halligen)	Schleswig-Holstein (îles et Halligen)	Schleswig-Holstein (Inseln und Halligen)	Schleswig-Holstein (isole e Halligen)	Schleswig-Holstein (islas y Halligen)	Schleswig-Holstein (ilhas e Halligen)
+DE-SL	oh:DE-SL	DE-SL	https://www.kmk.org/service/ferien.html				2026-12-19	Saarland	Sarre	Saarland	Saarland	Sarre	Sarre
+DE-SN	oh:DE-SN	DE-SN	https://www.kmk.org/service/ferien.html				2026-12-19	Saxony	Saxe	Sachsen	Sassonia	Sajonia	Saxónia
+DE-ST	oh:DE-ST	DE-ST	https://www.kmk.org/service/ferien.html				2026-12-19	Saxony-Anhalt	Saxe-Anhalt	Sachsen-Anhalt	Sassonia-Anhalt	Sajonia-Anhalt	Saxónia-Anhalt
+DE-TH	oh:DE-TH	DE-TH	https://www.kmk.org/service/ferien.html				2026-12-19	Thuringia	Thuringe	Thüringen	Turingia	Turingia	Turíngia
+FR-A	fr:Zone A	FR	https://www.education.gouv.fr/calendrier-scolaire-100148				2026-12-19	Zone A	Zone A	Zone A	Zona A	Zona A	Zona A
+FR-B	fr:Zone B	FR	https://www.education.gouv.fr/calendrier-scolaire-100148				2026-12-19	Zone B	Zone B	Zone B	Zona B	Zona B	Zona B
+FR-B-AM	fr:Zone B	FR,FR-GE-BR	https://www.education.gouv.fr/calendrier-scolaire-100148				2026-12-19	Zone B (Alsace and Moselle)	Zone B (Alsace et Moselle)	Zone B (Elsass und Mosel)	Zona B (Alsazia e Mosella)	Zona B (Alsacia y Mosela)	Zona B (Alsácia e Mosela)
+FR-C	fr:Zone C	FR	https://www.education.gouv.fr/calendrier-scolaire-100148				2026-12-19	Zone C	Zone C	Zone C	Zona C	Zona C	Zona C
+FR-CO	fr:Corse	FR	https://www.education.gouv.fr/calendrier-scolaire-100148		summer		2026-12-19	Corsica	Corse	Korsika	Corsica	Córcega	Córsega
+FR-GF	fr:Guyane	FR,FR-GY	https://www.education.gouv.fr/calendrier-scolaire-100148		summer		2026-12-19	French Guiana	Guyane	Französisch-Guayana	Guyana francese	Guayana Francesa	Guiana Francesa
+FR-GP	fr:Guadeloupe	FR,FR-GP	https://www.education.gouv.fr/calendrier-scolaire-100148		summer		2026-12-19	Guadeloupe	Guadeloupe	Guadeloupe	Guadalupa	Guadalupe	Guadalupe
+FR-MQ	fr:Martinique	FR,FR-MQ	https://www.education.gouv.fr/calendrier-scolaire-100148		summer		2026-12-19	Martinique	Martinique	Martinique	Martinica	Martinica	Martinica
+FR-PF	fr:Polynésie	FR	https://www.education.gouv.fr/calendrier-scolaire-100148		autumn		2026-12-19	French Polynesia	Polynésie française	Französisch-Polynesien	Polinesia francese	Polinesia Francesa	Polinésia Francesa
+FR-PM	fr:Saint Pierre et Miquelon	FR	https://www.education.gouv.fr/calendrier-scolaire-100148		summer		2026-12-19	Saint Pierre and Miquelon	Saint-Pierre-et-Miquelon	Saint-Pierre und Miquelon	Saint-Pierre e Miquelon	San Pedro y Miquelón	São Pedro e Miquelão
+FR-RE	fr:Réunion	FR,FR-RU	https://www.education.gouv.fr/calendrier-scolaire-100148		autumn,christmas		2026-12-19	Réunion	La Réunion	Réunion	Riunione	Reunión	Reunião
+FR-YT	fr:Mayotte	FR,FR-YT	https://www.education.gouv.fr/calendrier-scolaire-100148				2026-12-19	Mayotte	Mayotte	Mayotte	Mayotte	Mayotte	Mayotte
+PT-1	oh:PT;variant=Educação	PT	https://www.dge.mec.pt/calendario-escolar		autumn		2026-12-19	Mainland Portugal, years 1 to 4	Portugal continental, 1re à 4e année	Portugal, Festland, Klassen 1 bis 4	Portogallo continentale, classi 1–4	Portugal continental, cursos 1.º a 4.º	Portugal continental, 1.º ao 4.º ano
+PT-2	oh:PT;variant=5.º	PT	https://www.dge.mec.pt/calendario-escolar		autumn		2026-12-19	Mainland Portugal, years 5 to 8 and 10	Portugal continental, 5e à 8e et 10e année	Portugal, Festland, Klassen 5 bis 8 und 10	Portogallo continentale, classi 5–8 e 10	Portugal continental, cursos 5.º a 8.º y 10.º	Portugal continental, 5.º ao 8.º e 10.º ano
+PT-3	oh:PT;variant=9.º	PT	https://www.dge.mec.pt/calendario-escolar		autumn		2026-12-19	Mainland Portugal, years 9, 11 and 12	Portugal continental, 9e, 11e et 12e année	Portugal, Festland, Klassen 9, 11 und 12	Portogallo continentale, classi 9, 11 e 12	Portugal continental, cursos 9.º, 11.º y 12.º	Portugal continental, 9.º, 11.º e 12.º ano
+PT-AC	none	PT,PT-AC	https://edu.azores.gov.pt		*		2026-12-19	Azores	Açores	Azoren	Azzorre	Azores	Açores
+PT-MA-1	manual	PT,PT-MA	https://www.madeira.gov.pt		autumn,summer		2026-12-19	Madeira, years 1 to 4	Madère, 1re à 4e année	Madeira, Klassen 1 bis 4	Madeira, classi 1–4	Madeira, cursos 1.º a 4.º	Madeira, 1.º ao 4.º ano
+PT-MA-2	manual	PT,PT-MA	https://www.madeira.gov.pt		autumn,summer		2026-12-19	Madeira, years 5 to 8 and 10	Madère, 5e à 8e et 10e année	Madeira, Klassen 5 bis 8 und 10	Madeira, classi 5–8 e 10	Madeira, cursos 5.º a 8.º y 10.º	Madeira, 5.º ao 8.º e 10.º ano
+PT-MA-3	manual	PT,PT-MA	https://www.madeira.gov.pt		autumn,summer		2026-12-19	Madeira, years 9, 11 and 12	Madère, 9e, 11e et 12e année	Madeira, Klassen 9, 11 und 12	Madeira, classi 9, 11 e 12	Madeira, cursos 9.º, 11.º y 12.º	Madeira, 9.º, 11.º e 12.º ano
