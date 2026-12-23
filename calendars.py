@@ -17,7 +17,7 @@ import csv, datetime, json, pathlib, re, sys, urllib.request, zoneinfo
 HERE = pathlib.Path(__file__).resolve().parent
 LANGUAGES = ["en", "fr", "de", "it", "es", "pt-PT"]
 COUNTRIES = ["CH", "DE", "FR", "PT"]  # lus chez OpenHolidays
-MANUAL_COUNTRIES = ["ES", "GB", "IT"]  # relevés à la main : manual.tsv et public.tsv
+MANUAL_COUNTRIES = ["AT", "BE", "ES", "GB", "IT", "LU", "NL"]  # relevés à la main : manual.tsv et public.tsv
 KINDS = ["autumn", "christmas", "winter", "carnival", "easter", "spring", "ascension", "pentecost", "summer", "break", "day"]
 START = datetime.date(2026, 8, 1)
 SCHEMA = 1
@@ -41,6 +41,11 @@ SOURCES = [
     {"id": "es-ri", "name": "Fuente: Gobierno de La Rioja, Resolución 34/2026, BOR 16 de abril de 2026", "url": "https://web.larioja.org", "licence": ""},
     {"id": "es-ml", "name": "Fuente: Ministerio de Educación, Formación Profesional y Deportes, calendario escolar de Melilla 2026-2027",
      "url": "https://www.educacionfpydeportes.gob.es", "licence": ""},
+    {"id": "ris", "name": "Quelle: RIS, Bundeskanzleramt Österreich", "url": "https://www.ris.bka.gv.at", "licence": "CC BY 4.0"},
+    {"id": "legilux", "name": "Source : Legilux", "url": "https://legilux.public.lu", "licence": "CC BY 4.0"},
+    {"id": "rijksoverheid", "name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl", "licence": "CC0"},
+    {"id": "be-vlg", "name": "Vlaamse overheid, vlaanderen.be", "url": "https://www.vlaanderen.be", "licence": ""},
+    {"id": "be", "name": "SPF Emploi, Travail et Concertation sociale, jours fériés", "url": "https://emploi.belgique.be", "licence": ""},
     {"id": "postcodes", "name": "OpenPLZ API (OpenStreetMap), swisstopo", "url": "https://www.openplzapi.org", "licence": "ODbL 1.0"},
 ]
 

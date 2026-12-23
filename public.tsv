@@ -161,3 +161,81 @@ IT	2027-03-29	easter_monday	MIM
 IT	2027-04-25	Liberazione	MIM
 IT	2027-05-01	labour	MIM
 IT	2027-06-02	Festa della Repubblica	MIM
+AT	2027-01-01	new_year	RIS, Arbeitsruhegesetz § 7
+AT	2027-01-06	epiphany	RIS, Arbeitsruhegesetz § 7
+AT	2027-03-29	easter_monday	RIS, Arbeitsruhegesetz § 7
+AT	2027-05-01	labour	RIS, Arbeitsruhegesetz § 7
+AT	2027-05-06	ascension	RIS, Arbeitsruhegesetz § 7
+AT	2027-05-17	pentecost_monday	RIS, Arbeitsruhegesetz § 7
+AT	2027-05-27	corpus_christi	RIS, Arbeitsruhegesetz § 7
+AT	2027-08-15	assumption	RIS, Arbeitsruhegesetz § 7
+AT	2027-10-26	Nationalfeiertag	RIS, Arbeitsruhegesetz § 7
+AT	2027-11-01	all_saints	RIS, Arbeitsruhegesetz § 7
+AT	2027-12-08	immaculate	RIS, Arbeitsruhegesetz § 7
+AT	2027-12-25	christmas	RIS, Arbeitsruhegesetz § 7
+AT	2027-12-26	christmas_2	RIS, Arbeitsruhegesetz § 7
+AT	2028-01-01	new_year	RIS, Arbeitsruhegesetz § 7
+AT	2028-01-06	epiphany	RIS, Arbeitsruhegesetz § 7
+AT	2028-04-17	easter_monday	RIS, Arbeitsruhegesetz § 7
+AT	2028-05-01	labour	RIS, Arbeitsruhegesetz § 7
+AT	2028-05-25	ascension	RIS, Arbeitsruhegesetz § 7
+AT	2028-06-05	pentecost_monday	RIS, Arbeitsruhegesetz § 7
+AT	2028-06-15	corpus_christi	RIS, Arbeitsruhegesetz § 7
+AT	2028-08-15	assumption	RIS, Arbeitsruhegesetz § 7
+AT	2028-10-26	Nationalfeiertag	RIS, Arbeitsruhegesetz § 7
+AT	2028-11-01	all_saints	RIS, Arbeitsruhegesetz § 7
+AT	2028-12-08	immaculate	RIS, Arbeitsruhegesetz § 7
+AT	2028-12-25	christmas	RIS, Arbeitsruhegesetz § 7
+AT	2028-12-26	christmas_2	RIS, Arbeitsruhegesetz § 7
+BE	2027-01-01	new_year	SPF Emploi, liste légale
+BE	2027-03-29	easter_monday	SPF Emploi, liste légale
+BE	2027-05-01	labour	SPF Emploi, liste légale
+BE	2027-05-06	ascension	SPF Emploi, liste légale
+BE	2027-05-17	pentecost_monday	SPF Emploi, liste légale
+BE	2027-07-21	Fête nationale	SPF Emploi, liste légale
+BE	2027-08-15	assumption	SPF Emploi, liste légale
+BE	2027-11-01	all_saints	SPF Emploi, liste légale
+BE	2027-11-11	armistice	SPF Emploi, liste légale
+BE	2027-12-25	christmas	SPF Emploi, liste légale
+BE	2028-01-01	new_year	SPF Emploi, liste légale
+BE	2028-04-17	easter_monday	SPF Emploi, liste légale
+BE	2028-05-01	labour	SPF Emploi, liste légale
+BE	2028-05-25	ascension	SPF Emploi, liste légale
+BE	2028-06-05	pentecost_monday	SPF Emploi, liste légale
+BE	2028-07-21	Fête nationale	SPF Emploi, liste légale
+BE	2028-08-15	assumption	SPF Emploi, liste légale
+BE	2028-11-01	all_saints	SPF Emploi, liste légale
+BE	2028-11-11	armistice	SPF Emploi, liste légale
+BE	2028-12-25	christmas	SPF Emploi, liste légale
+LU	2027-01-01	new_year	Code du travail
+LU	2027-03-29	easter_monday	Code du travail
+LU	2027-05-01	labour	Code du travail
+LU	2027-05-06	ascension	Code du travail
+LU	2027-05-09	Journée de l'Europe	Code du travail
+LU	2027-05-17	pentecost_monday	Code du travail
+LU	2027-06-23	Fête nationale	Code du travail
+LU	2027-08-15	assumption	Code du travail
+LU	2027-11-01	all_saints	Code du travail
+LU	2027-12-25	christmas	Code du travail
+LU	2027-12-26	christmas_2	Code du travail
+LU	2028-01-01	new_year	Code du travail
+LU	2028-04-17	easter_monday	Code du travail
+LU	2028-05-01	labour	Code du travail
+LU	2028-05-09	Journée de l'Europe	Code du travail
+LU	2028-05-25	ascension	Code du travail
+LU	2028-06-05	pentecost_monday	Code du travail
+LU	2028-06-23	Fête nationale	Code du travail
+LU	2028-08-15	assumption	Code du travail
+LU	2028-11-01	all_saints	Code du travail
+LU	2028-12-25	christmas	Code du travail
+LU	2028-12-26	christmas_2	Code du travail
+NL	2027-01-01	new_year	rijksoverheid.nl
+NL	2027-03-28	easter	rijksoverheid.nl
+NL	2027-03-29	easter_monday	rijksoverheid.nl
+NL	2027-04-27	Koningsdag	rijksoverheid.nl
+NL	2027-05-05	Bevrijdingsdag	rijksoverheid.nl
+NL	2027-05-06	ascension	rijksoverheid.nl
+NL	2027-05-16	pentecost	rijksoverheid.nl
+NL	2027-05-17	pentecost_monday	rijksoverheid.nl
+NL	2027-12-25	christmas	rijksoverheid.nl
+NL	2027-12-26	christmas_2	rijksoverheid.nl

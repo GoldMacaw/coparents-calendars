@@ -1,6 +1,7 @@
 # coparents-calendars
 
-Official school holidays and public holidays for Switzerland, Germany, France, Portugal, Italy, Spain and the United Kingdom, in one JSON file:
+Official school holidays and public holidays for Switzerland, Germany, France, Portugal, Italy, Spain, the United Kingdom, Austria,
+Luxembourg, the Netherlands and Belgium, in one JSON file:
 
 **https://goldmacaw.github.io/coparents-calendars/calendars.json**
 
@@ -17,6 +18,10 @@ The file is rebuilt every Monday. It contains dates only: no personal data, no t
 | United Kingdom: bank holidays, Wales, Northern Ireland | [GOV.UK](https://www.gov.uk/bank-holidays), [Welsh Government](https://www.gov.wales/copyright-statement), [Department of Education](https://www.education-ni.gov.uk/articles/crown-copyright-education). Contains public sector information licensed under the Open Government Licence v3.0. | [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
 | Spain, public holidays 2027 | Fuente: Agencia Estatal Boletín Oficial del Estado, [www.boe.es](https://www.boe.es) | Free reuse, source cited |
 | Spain, school holidays | Andalucía (Información obtenida del Portal de la Junta de Andalucía), Canarias, Castilla-La Mancha, Castilla y León, Cataluña, Galicia, La Rioja, Melilla: official texts, source of each region in the file | Reuse allowed by each legal notice |
+| Austria | Quelle: RIS, Bundeskanzleramt Österreich (Schulzeitgesetz § 2 and ordinances) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Luxembourg | Source : Legilux, règlement grand-ducal du 3 juin 2026 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Netherlands | [Rijksoverheid](https://www.rijksoverheid.nl/service/copyright) | CC0 |
+| Belgium, Dutch-speaking schools | [Vlaamse overheid](https://www.vlaanderen.be/en/about-vlaanderenbe/disclaimer); public holidays: SPF Emploi | Free reuse |
 | Postcodes | [OpenPLZ API](https://www.openplzapi.org) (OpenStreetMap contributors), swisstopo | ODbL 1.0 and swisstopo open data |
 
 The resulting database (`site/calendars.json` and the `.tsv` files) is made available under the **Open Database License (ODbL) 1.0**.
@@ -27,6 +32,8 @@ The resulting database (`site/calendars.json` and the `.tsv` files) is made avai
 - A missing date stays missing. `local` lists the holidays each municipality sets by itself, `indicative` marks dates it may change.
 - No official school calendar was found for the Azores: only public holidays are listed. Same for England and Scotland, where each
   local authority or school sets its dates, and for the Spanish regions whose reuse terms are not confirmed.
+- Belgium: French- and German-speaking schools have public holidays only (reuse terms). In Brussels the calendar depends on the
+  school's language. Netherlands: autumn and February dates are advisory (`indicative`).
 - Italy and Spain: summer 2027 is listed as `missing` until the next school year is published. Basilicata: Christmas is missing.
 - **If in doubt, the school is right.** Corrections are welcome as issues, with a link to the official page.
 
