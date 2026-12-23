@@ -1,4 +1,4 @@
-region	date	name	source
+region	date	name	source	part
 ES	2027-01-01	new_year	BOE-A-2026-21254
 ES	2027-01-06	epiphany	BOE-A-2026-21254
 ES	2027-03-26	good_friday	BOE-A-2026-21254
@@ -239,3 +239,955 @@ NL	2027-05-16	pentecost	rijksoverheid.nl
 NL	2027-05-17	pentecost_monday	rijksoverheid.nl
 NL	2027-12-25	christmas	rijksoverheid.nl
 NL	2027-12-26	christmas_2	rijksoverheid.nl
+BG	2027-01-01	new_year	Code du travail, art. 154	
+BG	2027-03-03	bg_liberation	Code du travail, art. 154	
+BG	2027-04-30	good_friday	Code du travail, art. 154	
+BG	2027-05-01	labour	Code du travail, art. 154	
+BG	2027-05-01	holy_saturday	Code du travail, art. 154	
+BG	2027-05-02	easter	Code du travail, art. 154	
+BG	2027-05-03	easter_monday	Code du travail, art. 154	
+BG	2027-05-04	substitute	Code du travail, art. 154	
+BG	2027-05-06	st_george	Code du travail, art. 154	
+BG	2027-05-24	cyril_methodius	Code du travail, art. 154	
+BG	2027-09-06	bg_unification	Code du travail, art. 154	
+BG	2027-09-22	independence	Code du travail, art. 154	
+BG	2027-12-24	christmas_eve	Code du travail, art. 154	
+BG	2027-12-25	christmas	Code du travail, art. 154	
+BG	2027-12-26	christmas_2	Code du travail, art. 154	
+BG	2027-12-27	substitute	Code du travail, art. 154	
+BG	2027-12-28	substitute	Code du travail, art. 154	
+BG	2028-01-01	new_year	Code du travail, art. 154	
+BG	2028-01-03	substitute	Code du travail, art. 154	
+BG	2028-03-03	bg_liberation	Code du travail, art. 154	
+BG	2028-04-14	good_friday	Code du travail, art. 154	
+BG	2028-04-15	holy_saturday	Code du travail, art. 154	
+BG	2028-04-16	easter	Code du travail, art. 154	
+BG	2028-04-17	easter_monday	Code du travail, art. 154	
+BG	2028-05-01	labour	Code du travail, art. 154	
+BG	2028-05-06	st_george	Code du travail, art. 154	
+BG	2028-05-08	substitute	Code du travail, art. 154	
+BG	2028-05-24	cyril_methodius	Code du travail, art. 154	
+BG	2028-09-06	bg_unification	Code du travail, art. 154	
+BG	2028-09-22	independence	Code du travail, art. 154	
+BG	2028-12-24	christmas_eve	Code du travail, art. 154	
+BG	2028-12-25	christmas	Code du travail, art. 154	
+BG	2028-12-26	christmas_2	Code du travail, art. 154	
+BG	2028-12-27	substitute	Code du travail, art. 154	
+CZ	2027-01-01	new_year	Loi 245/2000 Sb.	
+CZ	2027-03-26	good_friday	Loi 245/2000 Sb.	
+CZ	2027-03-29	easter_monday	Loi 245/2000 Sb.	
+CZ	2027-05-01	labour	Loi 245/2000 Sb.	
+CZ	2027-05-08	victory	Loi 245/2000 Sb.	
+CZ	2027-07-05	cyril_methodius	Loi 245/2000 Sb.	
+CZ	2027-07-06	hus	Loi 245/2000 Sb.	
+CZ	2027-09-28	cz_statehood	Loi 245/2000 Sb.	
+CZ	2027-10-28	cz_1918	Loi 245/2000 Sb.	
+CZ	2027-11-17	cz_freedom	Loi 245/2000 Sb.	
+CZ	2027-12-24	christmas_eve	Loi 245/2000 Sb.	
+CZ	2027-12-25	christmas	Loi 245/2000 Sb.	
+CZ	2027-12-26	christmas_2	Loi 245/2000 Sb.	
+CZ	2028-01-01	new_year	Loi 245/2000 Sb.	
+CZ	2028-04-14	good_friday	Loi 245/2000 Sb.	
+CZ	2028-04-17	easter_monday	Loi 245/2000 Sb.	
+CZ	2028-05-01	labour	Loi 245/2000 Sb.	
+CZ	2028-05-08	victory	Loi 245/2000 Sb.	
+CZ	2028-07-05	cyril_methodius	Loi 245/2000 Sb.	
+CZ	2028-07-06	hus	Loi 245/2000 Sb.	
+CZ	2028-09-28	cz_statehood	Loi 245/2000 Sb.	
+CZ	2028-10-28	cz_1918	Loi 245/2000 Sb.	
+CZ	2028-11-17	cz_freedom	Loi 245/2000 Sb.	
+CZ	2028-12-24	christmas_eve	Loi 245/2000 Sb.	
+CZ	2028-12-25	christmas	Loi 245/2000 Sb.	
+CZ	2028-12-26	christmas_2	Loi 245/2000 Sb.	
+DK	2027-01-01	new_year	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2027-03-25	maundy_thursday	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2027-03-26	good_friday	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2027-03-28	easter	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2027-03-29	easter_monday	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2027-05-06	ascension	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2027-05-16	pentecost	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2027-05-17	pentecost_monday	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2027-12-25	christmas	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2027-12-26	christmas_2	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-01-01	new_year	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-04-13	maundy_thursday	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-04-14	good_friday	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-04-16	easter	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-04-17	easter_monday	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-05-25	ascension	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-06-04	pentecost	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-06-05	pentecost_monday	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-12-25	christmas	Lov nr. 1754 af 29.12.2025, § 2 a	
+DK	2028-12-26	christmas_2	Lov nr. 1754 af 29.12.2025, § 2 a	
+EE	2027-01-01	new_year	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-02-24	independence	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-03-26	good_friday	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-03-28	easter	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-05-01	labour	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-05-16	pentecost	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-06-23	ee_victory	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-06-24	st_john	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-08-20	independence_restored	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-12-24	christmas_eve	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-12-25	christmas	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2027-12-26	christmas_2	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-01-01	new_year	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-02-24	independence	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-04-14	good_friday	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-04-16	easter	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-05-01	labour	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-06-04	pentecost	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-06-23	ee_victory	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-06-24	st_john	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-08-20	independence_restored	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-12-24	christmas_eve	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-12-25	christmas	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+EE	2028-12-26	christmas_2	Loi sur les jours fériés, § 1 et 2 (Riigi Teataja)	
+FI	2027-01-01	new_year	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-01-06	epiphany	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-03-26	good_friday	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-03-28	easter	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-03-29	easter_monday	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-05-01	labour	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-05-06	ascension	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-05-16	pentecost	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-06-26	midsummer	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-11-06	all_saints	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-12-06	independence	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-12-25	christmas	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2027-12-26	christmas_2	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-01-01	new_year	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-01-06	epiphany	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-04-14	good_friday	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-04-16	easter	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-04-17	easter_monday	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-05-01	labour	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-05-25	ascension	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-06-04	pentecost	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-06-24	midsummer	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-11-04	all_saints	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-12-06	independence	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-12-25	christmas	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+FI	2028-12-26	christmas_2	Lois 652/2023 (1:6), 388/1937 et 272/1944	
+GR	2027-01-01	new_year	Loi 4808/2021, art. 60	
+GR	2027-01-06	epiphany	Loi 4808/2021, art. 60	
+GR	2027-03-25	gr_annunciation	Loi 4808/2021, art. 60	
+GR	2027-05-01	labour	Loi 4808/2021, art. 60	
+GR	2027-05-03	easter_monday	Loi 4808/2021, art. 60	
+GR	2027-08-15	assumption	Loi 4808/2021, art. 60	
+GR	2027-10-28	ohi	Loi 4808/2021, art. 60	
+GR	2027-12-25	christmas	Loi 4808/2021, art. 60	
+GR	2027-12-26	christmas_2	Loi 4808/2021, art. 60	
+GR	2028-01-01	new_year	Loi 4808/2021, art. 60	
+GR	2028-01-06	epiphany	Loi 4808/2021, art. 60	
+GR	2028-03-25	gr_annunciation	Loi 4808/2021, art. 60	
+GR	2028-04-17	easter_monday	Loi 4808/2021, art. 60	
+GR	2028-05-01	labour	Loi 4808/2021, art. 60	
+GR	2028-08-15	assumption	Loi 4808/2021, art. 60	
+GR	2028-10-28	ohi	Loi 4808/2021, art. 60	
+GR	2028-12-25	christmas	Loi 4808/2021, art. 60	
+GR	2028-12-26	christmas_2	Loi 4808/2021, art. 60	
+HR	2027-01-01	new_year	NN 110/2019	
+HR	2027-01-06	epiphany	NN 110/2019	
+HR	2027-03-28	easter	NN 110/2019	
+HR	2027-03-29	easter_monday	NN 110/2019	
+HR	2027-05-01	labour	NN 110/2019	
+HR	2027-05-27	corpus_christi	NN 110/2019	
+HR	2027-05-30	statehood	NN 110/2019	
+HR	2027-06-22	antifascist	NN 110/2019	
+HR	2027-08-05	hr_victory	NN 110/2019	
+HR	2027-08-15	assumption	NN 110/2019	
+HR	2027-11-01	all_saints	NN 110/2019	
+HR	2027-11-18	hr_remembrance	NN 110/2019	
+HR	2027-12-25	christmas	NN 110/2019	
+HR	2027-12-26	christmas_2	NN 110/2019	
+HR	2028-01-01	new_year	NN 110/2019	
+HR	2028-01-06	epiphany	NN 110/2019	
+HR	2028-04-16	easter	NN 110/2019	
+HR	2028-04-17	easter_monday	NN 110/2019	
+HR	2028-05-01	labour	NN 110/2019	
+HR	2028-05-30	statehood	NN 110/2019	
+HR	2028-06-15	corpus_christi	NN 110/2019	
+HR	2028-06-22	antifascist	NN 110/2019	
+HR	2028-08-05	hr_victory	NN 110/2019	
+HR	2028-08-15	assumption	NN 110/2019	
+HR	2028-11-01	all_saints	NN 110/2019	
+HR	2028-11-18	hr_remembrance	NN 110/2019	
+HR	2028-12-25	christmas	NN 110/2019	
+HR	2028-12-26	christmas_2	NN 110/2019	
+HU	2027-01-01	new_year	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-03-15	hu_1848	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-03-26	good_friday	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-03-29	easter_monday	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-05-01	labour	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-05-17	pentecost_monday	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-08-20	hu_state	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-10-23	hu_1956	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-11-01	all_saints	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-12-24	christmas_eve	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-12-25	christmas	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2027-12-26	christmas_2	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-01-01	new_year	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-03-15	hu_1848	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-04-14	good_friday	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-04-17	easter_monday	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-05-01	labour	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-06-05	pentecost_monday	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-08-20	hu_state	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-10-23	hu_1956	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-11-01	all_saints	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-12-24	christmas_eve	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-12-25	christmas	Loi LXXII de 2026, en vigueur le 14.11.2026	
+HU	2028-12-26	christmas_2	Loi LXXII de 2026, en vigueur le 14.11.2026	
+IE	2027-01-01	new_year	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2027-02-01	brigid	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2027-03-17	st_patrick	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2027-03-29	easter_monday	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2027-05-03	early_may	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2027-06-07	ie_june	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2027-08-02	ie_august	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2027-10-25	ie_october	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2027-12-25	christmas	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2027-12-26	christmas_2	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-01-01	new_year	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-02-07	brigid	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-03-17	st_patrick	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-04-17	easter_monday	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-05-01	early_may	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-06-05	ie_june	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-08-07	ie_august	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-10-30	ie_october	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-12-25	christmas	Organisation of Working Time Act 1997, S.I. 50/2022	
+IE	2028-12-26	christmas_2	Organisation of Working Time Act 1997, S.I. 50/2022	
+IS	2027-01-01	new_year	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-03-25	maundy_thursday	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-03-26	good_friday	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-03-28	easter	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-03-29	easter_monday	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-04-22	first_summer	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-05-01	labour	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-05-06	ascension	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-05-16	pentecost	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-05-17	pentecost_monday	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-06-17	national_day	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-08-02	is_commerce	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-12-24	christmas_eve	Lois 88/1971, art. 6, et 32/1997, art. 2	pm
+IS	2027-12-25	christmas	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-12-26	christmas_2	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2027-12-31	new_years_eve	Lois 88/1971, art. 6, et 32/1997, art. 2	pm
+IS	2028-01-01	new_year	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-04-13	maundy_thursday	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-04-14	good_friday	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-04-16	easter	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-04-17	easter_monday	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-04-20	first_summer	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-05-01	labour	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-05-25	ascension	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-06-04	pentecost	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-06-05	pentecost_monday	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-06-17	national_day	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-08-07	is_commerce	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-12-24	christmas_eve	Lois 88/1971, art. 6, et 32/1997, art. 2	pm
+IS	2028-12-25	christmas	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-12-26	christmas_2	Lois 88/1971, art. 6, et 32/1997, art. 2	
+IS	2028-12-31	new_years_eve	Lois 88/1971, art. 6, et 32/1997, art. 2	pm
+LT	2027-01-01	new_year	Code du travail, art. 123	
+LT	2027-02-16	lt_restoration	Code du travail, art. 123	
+LT	2027-03-11	independence_restored	Code du travail, art. 123	
+LT	2027-03-28	easter	Code du travail, art. 123	
+LT	2027-03-29	easter_monday	Code du travail, art. 123	
+LT	2027-05-01	labour	Code du travail, art. 123	
+LT	2027-05-02	mothers_day	Code du travail, art. 123	
+LT	2027-06-06	fathers_day	Code du travail, art. 123	
+LT	2027-06-24	st_john	Code du travail, art. 123	
+LT	2027-07-06	statehood	Code du travail, art. 123	
+LT	2027-08-15	assumption	Code du travail, art. 123	
+LT	2027-11-01	all_saints	Code du travail, art. 123	
+LT	2027-11-02	all_souls	Code du travail, art. 123	
+LT	2027-12-24	christmas_eve	Code du travail, art. 123	
+LT	2027-12-25	christmas	Code du travail, art. 123	
+LT	2027-12-26	christmas_2	Code du travail, art. 123	
+LT	2028-01-01	new_year	Code du travail, art. 123	
+LT	2028-02-16	lt_restoration	Code du travail, art. 123	
+LT	2028-03-11	independence_restored	Code du travail, art. 123	
+LT	2028-04-16	easter	Code du travail, art. 123	
+LT	2028-04-17	easter_monday	Code du travail, art. 123	
+LT	2028-05-01	labour	Code du travail, art. 123	
+LT	2028-05-07	mothers_day	Code du travail, art. 123	
+LT	2028-06-04	fathers_day	Code du travail, art. 123	
+LT	2028-06-24	st_john	Code du travail, art. 123	
+LT	2028-07-06	statehood	Code du travail, art. 123	
+LT	2028-08-15	assumption	Code du travail, art. 123	
+LT	2028-11-01	all_saints	Code du travail, art. 123	
+LT	2028-11-02	all_souls	Code du travail, art. 123	
+LT	2028-12-24	christmas_eve	Code du travail, art. 123	
+LT	2028-12-25	christmas	Code du travail, art. 123	
+LT	2028-12-26	christmas_2	Code du travail, art. 123	
+LV	2027-01-01	new_year	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-03-26	good_friday	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-03-28	easter	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-03-29	easter_monday	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-05-01	labour	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-05-04	independence_restored	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-05-09	mothers_day	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-05-16	pentecost	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-06-23	midsummer_eve	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-06-24	st_john	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-11-18	lv_proclamation	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-12-24	christmas_eve	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-12-25	christmas	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-12-26	christmas_2	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2027-12-31	new_years_eve	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-01-01	new_year	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-04-14	good_friday	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-04-16	easter	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-04-17	easter_monday	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-05-01	labour	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-05-04	independence_restored	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-05-14	mothers_day	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-06-04	pentecost	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-06-23	midsummer_eve	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-06-24	st_john	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-11-18	lv_proclamation	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-11-20	lv_proclamation_sub	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-12-24	christmas_eve	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-12-25	christmas	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-12-26	christmas_2	Loi sur les jours fériés, art. 1 (likumi.lv)	
+LV	2028-12-31	new_years_eve	Loi sur les jours fériés, art. 1 (likumi.lv)	
+NO	2027-01-01	new_year	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-03-25	maundy_thursday	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-03-26	good_friday	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-03-28	easter	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-03-29	easter_monday	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-05-01	labour	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-05-06	ascension	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-05-16	pentecost	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-05-17	constitution	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-05-17	pentecost_monday	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-12-25	christmas	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2027-12-26	christmas_2	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-01-01	new_year	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-04-13	maundy_thursday	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-04-14	good_friday	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-04-16	easter	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-04-17	easter_monday	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-05-01	labour	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-05-17	constitution	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-05-25	ascension	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-06-04	pentecost	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-06-05	pentecost_monday	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-12-25	christmas	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+NO	2028-12-26	christmas_2	LOV-1995-02-24-12 § 2, og lov om 1 og 17 mai	
+PL	2027-01-01	new_year	Dz.U. 2025 poz. 296	
+PL	2027-01-06	epiphany	Dz.U. 2025 poz. 296	
+PL	2027-03-28	easter	Dz.U. 2025 poz. 296	
+PL	2027-03-29	easter_monday	Dz.U. 2025 poz. 296	
+PL	2027-05-01	labour	Dz.U. 2025 poz. 296	
+PL	2027-05-03	pl_constitution	Dz.U. 2025 poz. 296	
+PL	2027-05-16	pentecost	Dz.U. 2025 poz. 296	
+PL	2027-05-27	corpus_christi	Dz.U. 2025 poz. 296	
+PL	2027-08-15	assumption	Dz.U. 2025 poz. 296	
+PL	2027-11-01	all_saints	Dz.U. 2025 poz. 296	
+PL	2027-11-11	independence	Dz.U. 2025 poz. 296	
+PL	2027-12-24	christmas_eve	Dz.U. 2025 poz. 296	
+PL	2027-12-25	christmas	Dz.U. 2025 poz. 296	
+PL	2027-12-26	christmas_2	Dz.U. 2025 poz. 296	
+PL	2028-01-01	new_year	Dz.U. 2025 poz. 296	
+PL	2028-01-06	epiphany	Dz.U. 2025 poz. 296	
+PL	2028-04-16	easter	Dz.U. 2025 poz. 296	
+PL	2028-04-17	easter_monday	Dz.U. 2025 poz. 296	
+PL	2028-05-01	labour	Dz.U. 2025 poz. 296	
+PL	2028-05-03	pl_constitution	Dz.U. 2025 poz. 296	
+PL	2028-06-04	pentecost	Dz.U. 2025 poz. 296	
+PL	2028-06-15	corpus_christi	Dz.U. 2025 poz. 296	
+PL	2028-08-15	assumption	Dz.U. 2025 poz. 296	
+PL	2028-11-01	all_saints	Dz.U. 2025 poz. 296	
+PL	2028-11-11	independence	Dz.U. 2025 poz. 296	
+PL	2028-12-24	christmas_eve	Dz.U. 2025 poz. 296	
+PL	2028-12-25	christmas	Dz.U. 2025 poz. 296	
+PL	2028-12-26	christmas_2	Dz.U. 2025 poz. 296	
+RO	2027-01-01	new_year	Code du travail, art. 139	
+RO	2027-01-02	new_year_2	Code du travail, art. 139	
+RO	2027-01-06	epiphany	Code du travail, art. 139	
+RO	2027-01-07	john_baptist	Code du travail, art. 139	
+RO	2027-01-24	ro_union	Code du travail, art. 139	
+RO	2027-04-30	good_friday	Code du travail, art. 139	
+RO	2027-05-01	labour	Code du travail, art. 139	
+RO	2027-05-02	easter	Code du travail, art. 139	
+RO	2027-05-03	easter_monday	Code du travail, art. 139	
+RO	2027-06-01	children_day	Code du travail, art. 139	
+RO	2027-06-20	pentecost	Code du travail, art. 139	
+RO	2027-06-21	pentecost_monday	Code du travail, art. 139	
+RO	2027-08-15	assumption	Code du travail, art. 139	
+RO	2027-11-30	st_andrew	Code du travail, art. 139	
+RO	2027-12-01	national_day	Code du travail, art. 139	
+RO	2027-12-25	christmas	Code du travail, art. 139	
+RO	2027-12-26	christmas_2	Code du travail, art. 139	
+RO	2028-01-01	new_year	Code du travail, art. 139	
+RO	2028-01-02	new_year_2	Code du travail, art. 139	
+RO	2028-01-06	epiphany	Code du travail, art. 139	
+RO	2028-01-07	john_baptist	Code du travail, art. 139	
+RO	2028-01-24	ro_union	Code du travail, art. 139	
+RO	2028-04-14	good_friday	Code du travail, art. 139	
+RO	2028-04-16	easter	Code du travail, art. 139	
+RO	2028-04-17	easter_monday	Code du travail, art. 139	
+RO	2028-05-01	labour	Code du travail, art. 139	
+RO	2028-06-01	children_day	Code du travail, art. 139	
+RO	2028-06-04	pentecost	Code du travail, art. 139	
+RO	2028-06-05	pentecost_monday	Code du travail, art. 139	
+RO	2028-08-15	assumption	Code du travail, art. 139	
+RO	2028-11-30	st_andrew	Code du travail, art. 139	
+RO	2028-12-01	national_day	Code du travail, art. 139	
+RO	2028-12-25	christmas	Code du travail, art. 139	
+RO	2028-12-26	christmas_2	Code du travail, art. 139	
+RS	2027-01-01	new_year	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-01-02	new_year_2	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-01-07	orthodox_christmas	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-02-15	rs_statehood	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-02-16	rs_statehood_2	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-04-30	good_friday	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-05-01	labour	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-05-01	holy_saturday	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-05-02	labour_2	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-05-02	easter	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-05-03	easter_monday	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-05-04	substitute	Loi sur les fêtes, art. 1 à 3a	
+RS	2027-11-11	armistice	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-01-01	new_year	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-01-02	new_year_2	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-01-03	substitute	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-01-07	orthodox_christmas	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-02-15	rs_statehood	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-02-16	rs_statehood_2	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-04-14	good_friday	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-04-15	holy_saturday	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-04-16	easter	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-04-17	easter_monday	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-05-01	labour	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-05-02	labour_2	Loi sur les fêtes, art. 1 à 3a	
+RS	2028-11-11	armistice	Loi sur les fêtes, art. 1 à 3a	
+SE	2027-01-01	new_year	Lag 1989:253	
+SE	2027-01-06	epiphany	Lag 1989:253	
+SE	2027-03-26	good_friday	Lag 1989:253	
+SE	2027-03-28	easter	Lag 1989:253	
+SE	2027-03-29	easter_monday	Lag 1989:253	
+SE	2027-05-01	labour	Lag 1989:253	
+SE	2027-05-06	ascension	Lag 1989:253	
+SE	2027-05-16	pentecost	Lag 1989:253	
+SE	2027-06-06	national_day	Lag 1989:253	
+SE	2027-06-26	midsummer	Lag 1989:253	
+SE	2027-11-06	all_saints	Lag 1989:253	
+SE	2027-12-25	christmas	Lag 1989:253	
+SE	2027-12-26	christmas_2	Lag 1989:253	
+SE	2028-01-01	new_year	Lag 1989:253	
+SE	2028-01-06	epiphany	Lag 1989:253	
+SE	2028-04-14	good_friday	Lag 1989:253	
+SE	2028-04-16	easter	Lag 1989:253	
+SE	2028-04-17	easter_monday	Lag 1989:253	
+SE	2028-05-01	labour	Lag 1989:253	
+SE	2028-05-25	ascension	Lag 1989:253	
+SE	2028-06-04	pentecost	Lag 1989:253	
+SE	2028-06-06	national_day	Lag 1989:253	
+SE	2028-06-24	midsummer	Lag 1989:253	
+SE	2028-11-04	all_saints	Lag 1989:253	
+SE	2028-12-25	christmas	Lag 1989:253	
+SE	2028-12-26	christmas_2	Lag 1989:253	
+SI	2027-01-01	new_year	ZPDPD, art. 1 et 2	
+SI	2027-01-02	new_year_2	ZPDPD, art. 1 et 2	
+SI	2027-02-08	preseren	ZPDPD, art. 1 et 2	
+SI	2027-03-28	easter	ZPDPD, art. 1 et 2	
+SI	2027-03-29	easter_monday	ZPDPD, art. 1 et 2	
+SI	2027-04-27	si_uprising	ZPDPD, art. 1 et 2	
+SI	2027-05-01	labour	ZPDPD, art. 1 et 2	
+SI	2027-05-02	labour_2	ZPDPD, art. 1 et 2	
+SI	2027-05-16	pentecost	ZPDPD, art. 1 et 2	
+SI	2027-06-25	statehood	ZPDPD, art. 1 et 2	
+SI	2027-08-15	assumption	ZPDPD, art. 1 et 2	
+SI	2027-10-31	reformation	ZPDPD, art. 1 et 2	
+SI	2027-11-01	all_saints	ZPDPD, art. 1 et 2	
+SI	2027-12-25	christmas	ZPDPD, art. 1 et 2	
+SI	2027-12-26	si_independence	ZPDPD, art. 1 et 2	
+SI	2028-01-01	new_year	ZPDPD, art. 1 et 2	
+SI	2028-01-02	new_year_2	ZPDPD, art. 1 et 2	
+SI	2028-02-08	preseren	ZPDPD, art. 1 et 2	
+SI	2028-04-16	easter	ZPDPD, art. 1 et 2	
+SI	2028-04-17	easter_monday	ZPDPD, art. 1 et 2	
+SI	2028-04-27	si_uprising	ZPDPD, art. 1 et 2	
+SI	2028-05-01	labour	ZPDPD, art. 1 et 2	
+SI	2028-05-02	labour_2	ZPDPD, art. 1 et 2	
+SI	2028-06-04	pentecost	ZPDPD, art. 1 et 2	
+SI	2028-06-25	statehood	ZPDPD, art. 1 et 2	
+SI	2028-08-15	assumption	ZPDPD, art. 1 et 2	
+SI	2028-10-31	reformation	ZPDPD, art. 1 et 2	
+SI	2028-11-01	all_saints	ZPDPD, art. 1 et 2	
+SI	2028-12-25	christmas	ZPDPD, art. 1 et 2	
+SI	2028-12-26	si_independence	ZPDPD, art. 1 et 2	
+SK	2027-01-01	new_year	Loi 241/1993, version du 29.10.2026	
+SK	2027-01-06	epiphany	Loi 241/1993, version du 29.10.2026	
+SK	2027-03-26	good_friday	Loi 241/1993, version du 29.10.2026	
+SK	2027-03-29	easter_monday	Loi 241/1993, version du 29.10.2026	
+SK	2027-05-01	labour	Loi 241/1993, version du 29.10.2026	
+SK	2027-05-08	victory	Loi 241/1993, version du 29.10.2026	
+SK	2027-07-05	cyril_methodius	Loi 241/1993, version du 29.10.2026	
+SK	2027-08-29	snp	Loi 241/1993, version du 29.10.2026	
+SK	2027-09-15	sorrows	Loi 241/1993, version du 29.10.2026	
+SK	2027-11-01	all_saints	Loi 241/1993, version du 29.10.2026	
+SK	2027-12-24	christmas_eve	Loi 241/1993, version du 29.10.2026	
+SK	2027-12-25	christmas	Loi 241/1993, version du 29.10.2026	
+SK	2027-12-26	christmas_2	Loi 241/1993, version du 29.10.2026	
+SK	2028-01-01	new_year	Loi 241/1993, version du 29.10.2026	
+SK	2028-01-06	epiphany	Loi 241/1993, version du 29.10.2026	
+SK	2028-04-14	good_friday	Loi 241/1993, version du 29.10.2026	
+SK	2028-04-17	easter_monday	Loi 241/1993, version du 29.10.2026	
+SK	2028-05-01	labour	Loi 241/1993, version du 29.10.2026	
+SK	2028-05-08	victory	Loi 241/1993, version du 29.10.2026	
+SK	2028-07-05	cyril_methodius	Loi 241/1993, version du 29.10.2026	
+SK	2028-08-29	snp	Loi 241/1993, version du 29.10.2026	
+SK	2028-09-15	sorrows	Loi 241/1993, version du 29.10.2026	
+SK	2028-11-01	all_saints	Loi 241/1993, version du 29.10.2026	
+SK	2028-12-24	christmas_eve	Loi 241/1993, version du 29.10.2026	
+SK	2028-12-25	christmas	Loi 241/1993, version du 29.10.2026	
+SK	2028-12-26	christmas_2	Loi 241/1993, version du 29.10.2026	
+AR	2027-01-01	new_year	Ley 27.399	
+AR	2027-02-08	carnival	Ley 27.399	
+AR	2027-02-09	carnival	Ley 27.399	
+AR	2027-03-24	ar_memory	Ley 27.399	
+AR	2027-03-26	good_friday	Ley 27.399	
+AR	2027-04-02	ar_malvinas	Ley 27.399	
+AR	2027-05-01	labour	Ley 27.399	
+AR	2027-05-25	ar_may	Ley 27.399	
+AR	2027-06-20	ar_belgrano	Ley 27.399	
+AR	2027-06-21	ar_guemes	Ley 27.399	
+AR	2027-07-09	independence	Ley 27.399	
+AR	2027-08-16	ar_san_martin	Ley 27.399	
+AR	2027-10-11	ar_diversity	Ley 27.399	
+AR	2027-11-20	ar_sovereignty	Ley 27.399	
+AR	2027-12-08	immaculate	Ley 27.399	
+AR	2027-12-25	christmas	Ley 27.399	
+AR	2028-01-01	new_year	Ley 27.399	
+AR	2028-02-28	carnival	Ley 27.399	
+AR	2028-02-29	carnival	Ley 27.399	
+AR	2028-03-24	ar_memory	Ley 27.399	
+AR	2028-04-02	ar_malvinas	Ley 27.399	
+AR	2028-04-14	good_friday	Ley 27.399	
+AR	2028-05-01	labour	Ley 27.399	
+AR	2028-05-25	ar_may	Ley 27.399	
+AR	2028-06-17	ar_guemes	Ley 27.399	
+AR	2028-06-20	ar_belgrano	Ley 27.399	
+AR	2028-07-09	independence	Ley 27.399	
+AR	2028-08-21	ar_san_martin	Ley 27.399	
+AR	2028-10-16	ar_diversity	Ley 27.399	
+AR	2028-11-20	ar_sovereignty	Ley 27.399	
+AR	2028-12-08	immaculate	Ley 27.399	
+AR	2028-12-25	christmas	Ley 27.399	
+BR	2027-01-01	new_year	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2027-04-21	br_tiradentes	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2027-05-01	labour	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2027-09-07	independence	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2027-10-12	br_aparecida	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2027-11-02	all_souls	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2027-11-15	br_republic	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2027-11-20	br_black	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2027-12-25	christmas	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2028-01-01	new_year	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2028-04-21	br_tiradentes	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2028-05-01	labour	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2028-09-07	independence	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2028-10-12	br_aparecida	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2028-11-02	all_souls	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2028-11-15	br_republic	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2028-11-20	br_black	Leis 662/1949, 6.802/1980 e 14.759/2023	
+BR	2028-12-25	christmas	Leis 662/1949, 6.802/1980 e 14.759/2023	
+CL	2027-01-01	new_year	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-03-26	good_friday	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-03-27	holy_saturday	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-05-01	labour	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-05-21	cl_navy	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-06-21	cl_indigenous	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-06-28	peter_paul	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-07-16	carmen	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-08-15	assumption	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-09-17	national_holidays	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-09-18	independence	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-09-19	cl_army	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-10-11	cl_two_worlds	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-10-31	cl_evangelical	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-11-01	all_saints	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-12-08	immaculate	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2027-12-25	christmas	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-01-01	new_year	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-04-14	good_friday	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-04-15	holy_saturday	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-05-01	labour	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-05-21	cl_navy	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-06-20	cl_indigenous	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-06-26	peter_paul	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-07-16	carmen	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-08-15	assumption	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-09-18	independence	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-09-19	cl_army	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-10-09	cl_two_worlds	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-10-27	cl_evangelical	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-11-01	all_saints	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-12-08	immaculate	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CL	2028-12-25	christmas	Leyes 2.977, 19.668, 20.148, 20.299, 20.983, 21.357 y Código del Trabajo, art. 35	
+CO	2027-01-01	new_year	Ley 51 de 1983	
+CO	2027-01-11	epiphany	Ley 51 de 1983	
+CO	2027-03-22	joseph	Ley 51 de 1983	
+CO	2027-03-25	maundy_thursday	Ley 51 de 1983	
+CO	2027-03-26	good_friday	Ley 51 de 1983	
+CO	2027-05-01	labour	Ley 51 de 1983	
+CO	2027-05-10	ascension	Ley 51 de 1983	
+CO	2027-05-31	corpus_christi	Ley 51 de 1983	
+CO	2027-06-07	sacred_heart	Ley 51 de 1983	
+CO	2027-07-05	peter_paul	Ley 51 de 1983	
+CO	2027-07-20	independence	Ley 51 de 1983	
+CO	2027-08-07	co_boyaca	Ley 51 de 1983	
+CO	2027-08-16	assumption	Ley 51 de 1983	
+CO	2027-10-18	raza	Ley 51 de 1983	
+CO	2027-11-01	all_saints	Ley 51 de 1983	
+CO	2027-11-15	co_cartagena	Ley 51 de 1983	
+CO	2027-12-08	immaculate	Ley 51 de 1983	
+CO	2027-12-25	christmas	Ley 51 de 1983	
+CO	2028-01-01	new_year	Ley 51 de 1983	
+CO	2028-01-10	epiphany	Ley 51 de 1983	
+CO	2028-03-20	joseph	Ley 51 de 1983	
+CO	2028-04-13	maundy_thursday	Ley 51 de 1983	
+CO	2028-04-14	good_friday	Ley 51 de 1983	
+CO	2028-05-01	labour	Ley 51 de 1983	
+CO	2028-05-29	ascension	Ley 51 de 1983	
+CO	2028-06-19	corpus_christi	Ley 51 de 1983	
+CO	2028-06-26	sacred_heart	Ley 51 de 1983	
+CO	2028-07-03	peter_paul	Ley 51 de 1983	
+CO	2028-07-20	independence	Ley 51 de 1983	
+CO	2028-08-07	co_boyaca	Ley 51 de 1983	
+CO	2028-08-21	assumption	Ley 51 de 1983	
+CO	2028-10-16	raza	Ley 51 de 1983	
+CO	2028-11-06	all_saints	Ley 51 de 1983	
+CO	2028-11-13	co_cartagena	Ley 51 de 1983	
+CO	2028-12-08	immaculate	Ley 51 de 1983	
+CO	2028-12-25	christmas	Ley 51 de 1983	
+CR	2027-01-01	new_year	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-03-25	maundy_thursday	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-03-26	good_friday	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-04-11	cr_santamaria	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-05-01	labour	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-07-25	cr_nicoya	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-08-02	cr_angeles	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-08-15	mothers_day	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-08-31	cr_afro	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-09-15	independence	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-12-01	cr_army	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2027-12-25	christmas	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-01-01	new_year	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-04-11	cr_santamaria	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-04-13	maundy_thursday	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-04-14	good_friday	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-05-01	labour	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-07-25	cr_nicoya	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-08-02	cr_angeles	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-08-15	mothers_day	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-08-31	cr_afro	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-09-15	independence	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-12-01	cr_army	Código de Trabajo, art. 148 (Ley 10050)	
+CR	2028-12-25	christmas	Código de Trabajo, art. 148 (Ley 10050)	
+DO	2027-01-01	new_year	Ley 139-97	
+DO	2027-01-04	epiphany	Ley 139-97	
+DO	2027-01-21	do_altagracia	Ley 139-97	
+DO	2027-01-25	do_duarte	Ley 139-97	
+DO	2027-02-27	independence	Ley 139-97	
+DO	2027-03-26	good_friday	Ley 139-97	
+DO	2027-05-03	labour	Ley 139-97	
+DO	2027-05-27	corpus_christi	Ley 139-97	
+DO	2027-08-16	do_restoration	Ley 139-97	
+DO	2027-09-24	mercedes	Ley 139-97	
+DO	2027-11-06	constitution_es	Ley 139-97	
+DO	2027-12-25	christmas	Ley 139-97	
+DO	2028-01-01	new_year	Ley 139-97	
+DO	2028-01-10	epiphany	Ley 139-97	
+DO	2028-01-21	do_altagracia	Ley 139-97	
+DO	2028-01-24	do_duarte	Ley 139-97	
+DO	2028-02-27	independence	Ley 139-97	
+DO	2028-04-14	good_friday	Ley 139-97	
+DO	2028-05-01	labour	Ley 139-97	
+DO	2028-06-15	corpus_christi	Ley 139-97	
+DO	2028-08-16	do_restoration	Ley 139-97	
+DO	2028-09-24	mercedes	Ley 139-97	
+DO	2028-11-06	constitution_es	Ley 139-97	
+DO	2028-12-25	christmas	Ley 139-97	
+EC	2027-01-01	new_year	Código del Trabajo, art. 65	
+EC	2027-02-08	carnival	Código del Trabajo, art. 65	
+EC	2027-02-09	carnival	Código del Trabajo, art. 65	
+EC	2027-03-26	good_friday	Código del Trabajo, art. 65	
+EC	2027-04-30	labour	Código del Trabajo, art. 65	
+EC	2027-05-24	ec_pichincha	Código del Trabajo, art. 65	
+EC	2027-08-09	first_cry	Código del Trabajo, art. 65	
+EC	2027-10-08	ec_guayaquil	Código del Trabajo, art. 65	
+EC	2027-11-02	all_souls	Código del Trabajo, art. 65	
+EC	2027-11-03	ec_cuenca	Código del Trabajo, art. 65	
+EC	2027-12-25	christmas	Código del Trabajo, art. 65	
+EC	2028-01-01	new_year	Código del Trabajo, art. 65	
+EC	2028-02-28	carnival	Código del Trabajo, art. 65	
+EC	2028-02-29	carnival	Código del Trabajo, art. 65	
+EC	2028-04-14	good_friday	Código del Trabajo, art. 65	
+EC	2028-05-01	labour	Código del Trabajo, art. 65	
+EC	2028-05-26	ec_pichincha	Código del Trabajo, art. 65	
+EC	2028-08-11	first_cry	Código del Trabajo, art. 65	
+EC	2028-10-09	ec_guayaquil	Código del Trabajo, art. 65	
+EC	2028-11-02	all_souls	Código del Trabajo, art. 65	
+EC	2028-11-03	ec_cuenca	Código del Trabajo, art. 65	
+EC	2028-12-25	christmas	Código del Trabajo, art. 65	
+GT	2027-01-01	new_year	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-03-25	maundy_thursday	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-03-26	good_friday	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-03-27	holy_saturday	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-05-03	labour	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-06-28	gt_army	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-09-15	independence	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-10-18	revolution	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-11-01	all_saints	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-12-24	christmas_eve	Código de Trabajo, art. 127, y Decreto 19-2018	pm
+GT	2027-12-25	christmas	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2027-12-31	new_years_eve	Código de Trabajo, art. 127, y Decreto 19-2018	pm
+GT	2028-01-01	new_year	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-04-13	maundy_thursday	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-04-14	good_friday	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-04-15	holy_saturday	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-05-01	labour	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-07-03	gt_army	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-09-15	independence	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-10-23	revolution	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-11-01	all_saints	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-12-24	christmas_eve	Código de Trabajo, art. 127, y Decreto 19-2018	pm
+GT	2028-12-25	christmas	Código de Trabajo, art. 127, y Decreto 19-2018	
+GT	2028-12-31	new_years_eve	Código de Trabajo, art. 127, y Decreto 19-2018	pm
+HN	2027-01-01	new_year	Código del Trabajo, art. 339	
+HN	2027-03-25	maundy_thursday	Código del Trabajo, art. 339	
+HN	2027-03-26	good_friday	Código del Trabajo, art. 339	
+HN	2027-03-27	holy_saturday	Código del Trabajo, art. 339	
+HN	2027-04-14	americas	Código del Trabajo, art. 339	
+HN	2027-05-01	labour	Código del Trabajo, art. 339	
+HN	2027-09-15	independence	Código del Trabajo, art. 339	
+HN	2027-12-25	christmas	Código del Trabajo, art. 339	
+HN	2028-01-01	new_year	Código del Trabajo, art. 339	
+HN	2028-04-13	maundy_thursday	Código del Trabajo, art. 339	
+HN	2028-04-14	americas	Código del Trabajo, art. 339	
+HN	2028-04-14	good_friday	Código del Trabajo, art. 339	
+HN	2028-04-15	holy_saturday	Código del Trabajo, art. 339	
+HN	2028-05-01	labour	Código del Trabajo, art. 339	
+HN	2028-09-15	independence	Código del Trabajo, art. 339	
+HN	2028-12-25	christmas	Código del Trabajo, art. 339	
+MX	2027-01-01	new_year	Ley Federal del Trabajo, art. 74	
+MX	2027-02-01	constitution_es	Ley Federal del Trabajo, art. 74	
+MX	2027-03-15	mx_juarez	Ley Federal del Trabajo, art. 74	
+MX	2027-05-01	labour	Ley Federal del Trabajo, art. 74	
+MX	2027-09-16	independence	Ley Federal del Trabajo, art. 74	
+MX	2027-11-15	revolution	Ley Federal del Trabajo, art. 74	
+MX	2027-12-25	christmas	Ley Federal del Trabajo, art. 74	
+MX	2028-01-01	new_year	Ley Federal del Trabajo, art. 74	
+MX	2028-02-07	constitution_es	Ley Federal del Trabajo, art. 74	
+MX	2028-03-20	mx_juarez	Ley Federal del Trabajo, art. 74	
+MX	2028-05-01	labour	Ley Federal del Trabajo, art. 74	
+MX	2028-09-16	independence	Ley Federal del Trabajo, art. 74	
+MX	2028-11-20	revolution	Ley Federal del Trabajo, art. 74	
+MX	2028-12-25	christmas	Ley Federal del Trabajo, art. 74	
+NI	2027-01-01	new_year	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-01-18	ni_dario	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-02-02	ni_peace	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-02-21	sandino	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-03-25	maundy_thursday	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-03-26	good_friday	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-05-01	labour	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-05-30	mothers_day	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-07-19	revolution	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-09-14	ni_san_jacinto	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-09-15	independence	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-11-08	fonseca	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-12-08	immaculate	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2027-12-25	christmas	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-01-01	new_year	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-01-18	ni_dario	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-02-02	ni_peace	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-02-21	sandino	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-04-13	maundy_thursday	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-04-14	good_friday	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-05-01	labour	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-05-30	mothers_day	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-07-19	revolution	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-09-14	ni_san_jacinto	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-09-15	independence	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-11-08	fonseca	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-12-08	immaculate	Código del Trabajo, art. 66 (Ley 1272)	
+NI	2028-12-25	christmas	Código del Trabajo, art. 66 (Ley 1272)	
+PA	2027-01-01	new_year	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-01-09	pa_martyrs	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-02-09	carnival	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-03-26	good_friday	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-05-01	labour	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-11-03	pa_separation	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-11-05	pa_colon	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-11-10	first_cry	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-11-28	pa_spain	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-11-29	pa_spain	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-12-08	mothers_day	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-12-20	pa_mourning	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2027-12-25	christmas	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-01-01	new_year	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-01-09	pa_martyrs	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-02-29	carnival	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-04-14	good_friday	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-05-01	labour	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-11-03	pa_separation	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-11-05	pa_colon	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-11-06	pa_colon	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-11-10	first_cry	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-11-28	pa_spain	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-12-08	mothers_day	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-12-20	pa_mourning	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PA	2028-12-25	christmas	Código de Trabajo, art. 46 y 47, Ley 291 de 2022	
+PE	2027-01-01	new_year	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-03-25	maundy_thursday	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-03-26	good_friday	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-05-01	labour	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-06-07	pe_arica	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-06-29	peter_paul	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-07-23	pe_air	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-07-28	national_holidays	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-07-29	national_holidays	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-08-06	pe_junin	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-08-30	pe_rosa	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-10-08	pe_angamos	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-11-01	all_saints	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-12-08	immaculate	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-12-09	pe_ayacucho	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2027-12-25	christmas	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-01-01	new_year	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-04-13	maundy_thursday	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-04-14	good_friday	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-05-01	labour	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-06-07	pe_arica	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-06-29	peter_paul	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-07-23	pe_air	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-07-28	national_holidays	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-07-29	national_holidays	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-08-06	pe_junin	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-08-30	pe_rosa	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-10-08	pe_angamos	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-11-01	all_saints	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-12-08	immaculate	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-12-09	pe_ayacucho	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PE	2028-12-25	christmas	D. Leg. 713, art. 6 (Leyes 31788 y 31822)	
+PY	2027-01-01	new_year	Ley 7544/2025	
+PY	2027-03-01	py_heroes	Ley 7544/2025	
+PY	2027-03-25	maundy_thursday	Ley 7544/2025	
+PY	2027-03-26	good_friday	Ley 7544/2025	
+PY	2027-05-01	labour	Ley 7544/2025	
+PY	2027-05-14	independence	Ley 7544/2025	
+PY	2027-05-15	independence	Ley 7544/2025	
+PY	2027-06-12	py_chaco	Ley 7544/2025	
+PY	2027-06-20	constitution_oath	Ley 7544/2025	
+PY	2027-08-15	py_asuncion	Ley 7544/2025	
+PY	2027-09-29	py_boqueron	Ley 7544/2025	
+PY	2027-12-08	py_caacupe	Ley 7544/2025	
+PY	2027-12-25	christmas	Ley 7544/2025	
+PY	2028-01-01	new_year	Ley 7544/2025	
+PY	2028-03-01	py_heroes	Ley 7544/2025	
+PY	2028-04-13	maundy_thursday	Ley 7544/2025	
+PY	2028-04-14	good_friday	Ley 7544/2025	
+PY	2028-05-01	labour	Ley 7544/2025	
+PY	2028-05-14	independence	Ley 7544/2025	
+PY	2028-05-15	independence	Ley 7544/2025	
+PY	2028-06-12	py_chaco	Ley 7544/2025	
+PY	2028-06-20	constitution_oath	Ley 7544/2025	
+PY	2028-08-15	py_asuncion	Ley 7544/2025	
+PY	2028-09-29	py_boqueron	Ley 7544/2025	
+PY	2028-12-08	py_caacupe	Ley 7544/2025	
+PY	2028-12-25	christmas	Ley 7544/2025	
+SV	2027-01-01	new_year	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-03-25	maundy_thursday	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-03-26	good_friday	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-03-27	holy_saturday	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-05-01	labour	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-05-10	mothers_day	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-06-17	fathers_day	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-08-06	sv_salvador	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-09-15	independence	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-11-02	all_souls	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2027-12-25	christmas	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-01-01	new_year	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-04-13	maundy_thursday	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-04-14	good_friday	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-04-15	holy_saturday	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-05-01	labour	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-05-10	mothers_day	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-06-17	fathers_day	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-08-06	sv_salvador	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-09-15	independence	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-11-02	all_souls	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+SV	2028-12-25	christmas	Código de Trabajo, art. 190, Decretos 208/2012 y 339/2016	
+UY	2027-01-01	new_year	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-01-06	epiphany	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-02-08	carnival	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-02-09	carnival	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-03-22	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-03-23	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-03-24	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-03-25	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-03-26	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-03-27	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-04-19	uy_33	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-05-01	labour	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-05-17	uy_piedras	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-06-19	uy_artigas	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-07-18	constitution_oath	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-08-25	independence	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-10-11	raza	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-11-02	all_souls	Decreto-ley 14.977 y Ley 16.805	
+UY	2027-12-25	christmas	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-01-01	new_year	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-01-06	epiphany	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-02-28	carnival	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-02-29	carnival	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-04-10	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-04-11	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-04-12	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-04-13	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-04-14	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-04-15	uy_tourism	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-04-17	uy_33	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-05-01	labour	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-05-22	uy_piedras	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-06-19	uy_artigas	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-07-18	constitution_oath	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-08-25	independence	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-10-16	raza	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-11-02	all_souls	Decreto-ley 14.977 y Ley 16.805	
+UY	2028-12-25	christmas	Decreto-ley 14.977 y Ley 16.805	
+VE	2027-01-01	new_year	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-02-08	carnival	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-02-09	carnival	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-03-25	maundy_thursday	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-03-26	good_friday	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-04-19	declaration_independence	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-05-01	labour	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-06-24	ve_carabobo	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-07-05	independence	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-07-24	ve_bolivar	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-10-12	ve_resistance	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-12-24	christmas_eve	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-12-25	christmas	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2027-12-31	new_years_eve	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-01-01	new_year	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-02-28	carnival	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-02-29	carnival	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-04-13	maundy_thursday	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-04-14	good_friday	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-04-19	declaration_independence	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-05-01	labour	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-06-24	ve_carabobo	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-07-05	independence	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-07-24	ve_bolivar	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-10-12	ve_resistance	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-12-24	christmas_eve	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-12-25	christmas	LOTTT, art. 184, y Ley de Fiestas Nacionales	
+VE	2028-12-31	new_years_eve	LOTTT, art. 184, y Ley de Fiestas Nacionales	

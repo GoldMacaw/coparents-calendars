@@ -1,7 +1,6 @@
 # coparents-calendars
 
-Official school holidays and public holidays for Switzerland, Germany, France, Portugal, Italy, Spain, the United Kingdom, Austria,
-Luxembourg, the Netherlands and Belgium, in one JSON file:
+Official school holidays and public holidays for most of Europe and Latin America, in one JSON file:
 
 **https://goldmacaw.github.io/coparents-calendars/calendars.json**
 
@@ -22,6 +21,14 @@ The file is rebuilt every Monday. It contains dates only: no personal data, no t
 | Luxembourg | Source : Legilux, règlement grand-ducal du 3 juin 2026 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Netherlands | [Rijksoverheid](https://www.rijksoverheid.nl/service/copyright) | CC0 |
 | Belgium, Dutch-speaking schools | [Vlaamse overheid](https://www.vlaanderen.be/en/about-vlaanderenbe/disclaimer); public holidays: SPF Emploi | Free reuse |
+| Estonia, Latvia, Lithuania, Czechia, Hungary, Croatia, Slovenia, Romania, Bulgaria, Serbia, Montenegro, North Macedonia, Albania, Greece | Official journals and ministries, linked for each region in the file | Official texts, excluded from copyright by each country’s law |
+| Poland | Źródło: [gov.pl](https://www.gov.pl/web/edukacja) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Ireland | Source: Department of Education, Ireland; public holidays © Houses of the Oireachtas | [Re-use of PSI](https://www.gov.ie/en/department-of-education/organisation-information/re-use-of-public-sector-information-in-the-department-of-education/), [CC BY 4.0](https://www.oireachtas.ie/en/copyright-and-reuse/) |
+| Denmark, Norway, Sweden, Iceland, Slovakia: public holidays | Retsinformation, Lovdata, Riksdagen, Alþingi, Slov-Lex | Official texts, excluded from copyright |
+| Finland: public holidays | [Finlex](https://www.finlex.fi) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mexico, Dominican Republic, Venezuela, Ecuador, Costa Rica, Peru, Uruguay, Chile, Colombia (Bogotá) | Official journals and ministries, linked for each region | Official texts, excluded from copyright by each country’s law |
+| Argentina: public holidays | Fuente: [argentina.gob.ar](https://www.argentina.gob.ar) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Brazil, Guatemala, Honduras, Nicaragua, El Salvador, Panama, Paraguay: public holidays | Laws of each country, linked for each country | Official texts, excluded from copyright |
 | Postcodes | [OpenPLZ API](https://www.openplzapi.org) (OpenStreetMap contributors), swisstopo | ODbL 1.0 and swisstopo open data |
 
 The resulting database (`site/calendars.json` and the `.tsv` files) is made available under the **Open Database License (ODbL) 1.0**.
@@ -35,6 +42,11 @@ The resulting database (`site/calendars.json` and the `.tsv` files) is made avai
 - Belgium: French- and German-speaking schools have public holidays only (reuse terms). In Brussels the calendar depends on the
   school's language. Netherlands: autumn and February dates are advisory (`indicative`).
 - Italy and Spain: summer 2027 is listed as `missing` until the next school year is published. Basilicata: Christmas is missing.
+- Nordic countries, Slovakia, Argentina, Brazil, Colombia outside Bogotá, six Chilean regions and Central America: public
+  holidays only, as each municipality, province or school sets its dates, or as reuse is not confirmed.
+- Where the end of the summer or of the school year is not published yet (Hungary, Croatia, Albania, Ireland, Mexico,
+  Peru, Chile and others), it is listed as `missing`. Lithuania: Christmas is missing. Czechia: the autumn break is missing.
+- Iceland and Guatemala: 24 and 31 December are public holidays in the afternoon only.
 - **If in doubt, the school is right.** Corrections are welcome as issues, with a link to the official page.
 
 ## Checks

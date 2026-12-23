@@ -92,3 +92,128 @@ national_lu	Fête nationale	National Day (Luxembourg)	Fête nationale	Nationalfe
 europe_day	Journée de l'Europe	Europe Day	Journée de l’Europe	Europatag	Festa dell’Europa	Día de Europa	Dia da Europa
 kings_day	Koningsdag	King’s Day	Fête du Roi (Pays-Bas)	Königstag	Festa del Re	Día del Rey	Dia do Rei
 liberation_nl	Bevrijdingsdag	Liberation Day (Netherlands)	Fête de la Libération (Pays-Bas)	Befreiungstag	Festa della Liberazione (Paesi Bassi)	Día de la Liberación (Países Bajos)	Dia da Libertação (Países Baixos)
+christmas_eve	Wigilia|Štědrý den|Štedrý deň|Szenteste|Kūčios|Ziemassvētku vakars|Jõululaupäev|Бъдни вечер|Nochebuena|Aðfangadagur (frá kl. 13)|Nochebuena (desde las 12 h)	Christmas Eve	Veille de Noël	Heiligabend	Vigilia di Natale	Nochebuena	Véspera de Natal
+new_years_eve	Vecgada diena|Fin de Año|Gamlársdagur (frá kl. 13)|Fin de Año (desde las 12 h)	New Year’s Eve	Saint-Sylvestre	Silvester	San Silvestro	Nochevieja	Véspera de Ano Novo
+new_year_2	Anul Nou (2)|Нова година (2)|Novo leto (2. dan)	New Year (second day)	Nouvel An (2e jour)	Neujahr (2. Tag)	Capodanno (secondo giorno)	Año Nuevo (segundo día)	Ano Novo (segundo dia)
+labour_2	Празник рада (2)|Praznik dela (2. dan)	Labour Day (second day)	Fête du Travail (2e jour)	Tag der Arbeit (2. Tag)	Festa del lavoro (secondo giorno)	Día del Trabajo (segundo día)	Dia do Trabalhador (segundo dia)
+holy_saturday	Велика събота|Велика субота|Sábado Santo	Holy Saturday	Samedi saint	Karsamstag	Sabato santo	Sábado Santo	Sábado Santo
+midsummer	Juhannuspäivä|Midsommardagen	Midsummer Day	Fête de la mi-été	Mittsommertag	Festa di mezza estate	Día de pleno verano	Dia do solstício de verão
+midsummer_eve	Līgo diena	Midsummer Eve	Veille de la Saint-Jean	Mittsommerabend	Vigilia di San Giovanni	Víspera de San Juan	Véspera de São João
+mothers_day	Motinos diena|Mātes diena|Día de la Madre	Mother’s Day	Fête des mères	Muttertag	Festa della mamma	Día de la Madre	Dia da Mãe
+fathers_day	Tėvo diena|Día del Padre	Father’s Day	Fête des pères	Vatertag	Festa del papà	Día del Padre	Dia do Pai
+all_souls	Vėlinės|Día de los Difuntos|Finados	All Souls’ Day	Jour des défunts	Allerseelen	Commemorazione dei defunti	Día de los Difuntos	Dia de Finados
+independence	Itsenäisyyspäivä|Iseseisvuspäev|Ден на Независимостта|Narodowe Święto Niepodległości|Día de la Independencia|Independência do Brasil|Independencia Nacional|Declaratoria de la Independencia	Independence Day	Fête de l’indépendance	Unabhängigkeitstag	Festa dell’indipendenza	Día de la Independencia	Dia da Independência
+declaration_independence	Declaración de la Independencia	Declaration of Independence	Déclaration d’indépendance	Unabhängigkeitserklärung	Dichiarazione d’indipendenza	Declaración de la Independencia	Declaração da Independência
+independence_restored	Taasiseseisvumispäev|Neatkarības atjaunošanas diena|Nepriklausomybės atkūrimo diena	Restoration of Independence	Restauration de l’indépendance	Wiederherstellung der Unabhängigkeit	Ripristino dell’indipendenza	Restauración de la Independencia	Restauração da Independência
+statehood	Dan državnosti|Valstybės diena	Statehood Day	Fête de l’État	Tag der Staatlichkeit	Festa dello Stato	Día del Estado	Dia do Estado
+national_day	Ziua Națională|Sveriges nationaldag|Þjóðhátíðardagur Íslands	National Day	Fête nationale	Nationalfeiertag	Festa nazionale	Fiesta nacional	Dia Nacional
+cyril_methodius	Den slovanských věrozvěstů Cyrila a Metoděje|Sviatok svätého Cyrila a Metoda|Ден на светите братя Кирил и Методий	Saints Cyril and Methodius	Saints Cyrille et Méthode	Kyrill und Method	Santi Cirillo e Metodio	Santos Cirilo y Metodio	Santos Cirilo e Metódio
+children_day	Ziua Copilului	Children’s Day	Journée de l’enfance	Kindertag	Giornata dei bambini	Día del Niño	Dia da Criança
+john_baptist	Sfântul Ioan Botezătorul	St John the Baptist	Saint-Jean-Baptiste	Johannes der Täufer	San Giovanni Battista	San Juan Bautista	São João Baptista
+ro_union	Ziua Unirii Principatelor Române	Union of the Romanian Principalities	Union des principautés roumaines	Vereinigung der rumänischen Fürstentümer	Unione dei Principati romeni	Unión de los Principados Rumanos	União dos Principados Romenos
+hu_state	Az államalapítás ünnepe	State Foundation Day	Fête de la fondation de l’État	Staatsgründungsfeiertag	Festa della fondazione dello Stato	Fiesta de la Fundación del Estado	Dia da Fundação do Estado
+hu_1848	Nemzeti ünnep, 1848	1848 Revolution Day	Révolution de 1848	Gedenktag der Revolution von 1848	Anniversario della rivoluzione del 1848	Aniversario de la Revolución de 1848	Aniversário da Revolução de 1848
+hu_1956	Nemzeti ünnep, 1956	1956 Revolution Day	Révolution de 1956	Gedenktag der Revolution von 1956	Anniversario della rivoluzione del 1956	Aniversario de la Revolución de 1956	Aniversário da Revolução de 1956
+antifascist	Dan antifašističke borbe	Anti-Fascist Struggle Day	Journée de la lutte antifasciste	Tag des antifaschistischen Kampfes	Giornata della lotta antifascista	Día de la Lucha Antifascista	Dia da Luta Antifascista
+hr_victory	Dan pobjede i domovinske zahvalnosti	Victory and Homeland Thanksgiving Day	Fête de la Victoire et de la gratitude envers la patrie	Tag des Sieges und der Heimatdankbarkeit	Giornata della vittoria e della gratitudine patria	Día de la Victoria y de la Gratitud a la Patria	Dia da Vitória e da Gratidão à Pátria
+hr_remembrance	Dan sjećanja	Remembrance Day (Vukovar and Škabrnja)	Jour du souvenir (Vukovar et Škabrnja)	Gedenktag (Vukovar und Škabrnja)	Giorno della memoria (Vukovar e Škabrnja)	Día del Recuerdo (Vukovar y Škabrnja)	Dia da Memória (Vukovar e Škabrnja)
+si_independence	Dan samostojnosti in enotnosti	Independence and Unity Day	Fête de l’indépendance et de l’unité	Tag der Unabhängigkeit und Einheit	Festa dell’indipendenza e dell’unità	Día de la Independencia y la Unidad	Dia da Independência e da Unidade
+si_uprising	Dan upora proti okupatorju	Day of Uprising Against Occupation	Journée de la résistance à l’occupant	Tag des Widerstands gegen die Besatzung	Giornata della resistenza all’occupazione	Día de la Resistencia contra la Ocupación	Dia da Resistência ao Ocupante
+preseren	Prešernov dan	Prešeren Day (Slovenian culture)	Journée Prešeren (culture slovène)	Prešeren-Tag (slowenische Kultur)	Giornata di Prešeren (cultura slovena)	Día de Prešeren (cultura eslovena)	Dia de Prešeren (cultura eslovena)
+cz_freedom	Den boje za svobodu a demokracii	Struggle for Freedom and Democracy Day	Journée de la lutte pour la liberté et la démocratie	Tag des Kampfes für Freiheit und Demokratie	Giornata della lotta per la libertà e la democrazia	Día de la Lucha por la Libertad y la Democracia	Dia da Luta pela Liberdade e pela Democracia
+hus	Den upálení mistra Jana Husa	Jan Hus Day	Journée de Jan Hus	Jan-Hus-Tag	Giornata di Jan Hus	Día de Jan Hus	Dia de Jan Hus
+cz_1918	Den vzniku samostatného československého státu	Independent Czechoslovak State Day	Fondation de l’État tchécoslovaque	Gründung der Tschechoslowakei	Fondazione dello Stato cecoslovacco	Fundación del Estado checoslovaco	Fundação do Estado Checoslovaco
+cz_statehood	Den české státnosti	Czech Statehood Day (St Wenceslas)	Fête de l’État tchèque (Saint-Venceslas)	Tag der tschechischen Staatlichkeit (Wenzelstag)	Festa dello Stato ceco (San Venceslao)	Día del Estado checo (San Venceslao)	Dia do Estado Checo (São Venceslau)
+sorrows	Sedembolestná Panna Mária	Our Lady of Sorrows	Notre-Dame des Douleurs	Gedächtnis der Schmerzen Mariens	Beata Vergine Addolorata	Virgen de los Dolores	Nossa Senhora das Dores
+snp	Výročie SNP	Slovak National Uprising	Soulèvement national slovaque	Slowakischer Nationalaufstand	Insurrezione nazionale slovacca	Levantamiento Nacional Eslovaco	Revolta Nacional Eslovaca
+ee_victory	Võidupüha	Victory Day (1919)	Jour de la Victoire (1919)	Siegestag (1919)	Giorno della Vittoria (1919)	Día de la Victoria (1919)	Dia da Vitória (1919)
+lv_proclamation	Latvijas Republikas proklamēšanas diena	Proclamation of the Republic of Latvia	Proclamation de la République de Lettonie	Ausrufung der Republik Lettland	Proclamazione della Repubblica di Lettonia	Proclamación de la República de Letonia	Proclamação da República da Letónia
+lv_proclamation_sub	Latvijas Republikas proklamēšanas diena (report)	Proclamation of the Republic of Latvia (substitute day)	Proclamation de la République de Lettonie (jour de remplacement)	Ausrufung der Republik Lettland (Ersatztag)	Proclamazione della Repubblica di Lettonia (giorno sostitutivo)	Proclamación de la República de Letonia (día sustitutivo)	Proclamação da República da Letónia (dia de substituição)
+lt_restoration	Valstybės atkūrimo diena	Restoration of the State Day	Fête de la restauration de l’État	Tag der Wiederherstellung des Staates	Giorno del ripristino dello Stato	Día de la Restauración del Estado	Dia da Restauração do Estado
+pl_constitution	Święto Narodowe Trzeciego Maja	Constitution Day (3 May)	Fête de la Constitution du 3 mai	Tag der Verfassung vom 3. Mai	Festa della Costituzione del 3 maggio	Fiesta de la Constitución del 3 de mayo	Dia da Constituição de 3 de Maio
+ie_june	June bank holiday	June bank holiday	Jour férié de juin	Feiertag im Juni	Festività di giugno	Festivo de junio	Feriado de junho
+ie_august	August bank holiday	August bank holiday	Jour férié d’août	Feiertag im August	Festività di agosto	Festivo de agosto	Feriado de agosto
+ie_october	October bank holiday	October bank holiday	Jour férié d’octobre	Feiertag im Oktober	Festività di ottobre	Festivo de octubre	Feriado de outubro
+brigid	St Brigid's Day	St Brigid’s Day	Sainte-Brigitte	Brigidentag	Santa Brigida	Santa Brígida	Santa Brígida
+constitution	Grunnlovsdag	Constitution Day	Fête de la Constitution	Verfassungstag	Festa della Costituzione	Día de la Constitución	Dia da Constituição
+constitution_oath	Jura de la Constitución	Constitution Oath Day	Serment de la Constitution	Verfassungsschwur	Giuramento della Costituzione	Jura de la Constitución	Juramento da Constituição
+is_commerce	Frídagur verslunarmanna	Commerce Day	Fête du commerce	Tag der Kaufleute	Festa del commercio	Día del Comercio	Dia do Comércio
+first_summer	Sumardagurinn fyrsti	First Day of Summer	Premier jour de l’été	Erster Sommertag	Primo giorno d’estate	Primer día del verano	Primeiro dia do verão
+gr_annunciation	Ευαγγελισμός και Εθνική Εορτή	Annunciation and Independence Day	Annonciation et fête nationale	Mariä Verkündigung und Nationalfeiertag	Annunciazione e festa nazionale	Anunciación y fiesta nacional	Anunciação e festa nacional
+ohi	Ημέρα του Όχι	Ohi Day	Jour du Non (Ohi)	Ochi-Tag	Giorno del No (Ohi)	Día del No (Ohi)	Dia do Não (Ohi)
+orthodox_christmas	Божић	Orthodox Christmas	Noël orthodoxe	Orthodoxe Weihnachten	Natale ortodosso	Navidad ortodoxa	Natal ortodoxo
+rs_statehood	Сретење	Statehood Day (Sretenje)	Fête de l’État (Sretenje)	Staatsfeiertag (Sretenje)	Festa dello Stato (Sretenje)	Día del Estado (Sretenje)	Dia do Estado (Sretenje)
+rs_statehood_2	Сретење (2)	Statehood Day (second day)	Fête de l’État (2e jour)	Staatsfeiertag (2. Tag)	Festa dello Stato (secondo giorno)	Día del Estado (segundo día)	Dia do Estado (segundo dia)
+substitute	Неприсъствен ден|Нерадни дан	Substitute day off	Jour de remplacement	Ersatzfeiertag	Giorno sostitutivo	Día de descanso sustitutivo	Dia de descanso de substituição
+st_george	Гергьовден	St George’s Day (Army Day)	Saint-Georges (fête de l’armée)	Georgstag (Tag der Armee)	San Giorgio (festa dell’esercito)	San Jorge (Día del Ejército)	São Jorge (Dia do Exército)
+bg_liberation	Ден на Освобождението	Liberation Day	Fête de la Libération	Tag der Befreiung	Festa della Liberazione	Día de la Liberación	Dia da Libertação
+bg_unification	Ден на Съединението	Unification Day	Fête de l’Unification	Tag der Vereinigung	Festa dell’Unificazione	Día de la Unificación	Dia da Unificação
+cr_nicoya	Anexión del Partido de Nicoya	Annexation of Nicoya	Annexion de Nicoya	Anschluss von Nicoya	Annessione di Nicoya	Anexión del Partido de Nicoya	Anexação de Nicoya
+sandino	Augusto C. Sandino	Augusto C. Sandino Day	Journée Augusto C. Sandino	Augusto-C.-Sandino-Tag	Giornata di Augusto C. Sandino	Augusto C. Sandino	Dia de Augusto C. Sandino
+fonseca	Carlos Fonseca Amador	Carlos Fonseca Amador Day	Journée Carlos Fonseca Amador	Carlos-Fonseca-Amador-Tag	Giornata di Carlos Fonseca Amador	Carlos Fonseca Amador	Dia de Carlos Fonseca Amador
+ni_dario	Rubén Darío	Rubén Darío Day	Journée Rubén Darío	Rubén-Darío-Tag	Giornata di Rubén Darío	Rubén Darío	Dia de Rubén Darío
+pe_arica	Batalla de Arica y Día de la Bandera	Battle of Arica and Flag Day	Bataille d’Arica et jour du drapeau	Schlacht von Arica und Tag der Flagge	Battaglia di Arica e giornata della bandiera	Batalla de Arica y Día de la Bandera	Batalha de Arica e Dia da Bandeira
+pe_ayacucho	Batalla de Ayacucho	Battle of Ayacucho	Bataille d’Ayacucho	Schlacht von Ayacucho	Battaglia di Ayacucho	Batalla de Ayacucho	Batalha de Ayacucho
+py_boqueron	Batalla de Boquerón	Battle of Boquerón	Bataille de Boquerón	Schlacht von Boquerón	Battaglia di Boquerón	Batalla de Boquerón	Batalha de Boquerón
+co_boyaca	Batalla de Boyacá	Battle of Boyacá	Bataille de Boyacá	Schlacht von Boyacá	Battaglia di Boyacá	Batalla de Boyacá	Batalha de Boyacá
+ve_carabobo	Batalla de Carabobo	Battle of Carabobo	Bataille de Carabobo	Schlacht von Carabobo	Battaglia di Carabobo	Batalla de Carabobo	Batalha de Carabobo
+pe_junin	Batalla de Junín	Battle of Junín	Bataille de Junín	Schlacht von Junín	Battaglia di Junín	Batalla de Junín	Batalha de Junín
+uy_piedras	Batalla de Las Piedras	Battle of Las Piedras	Bataille de Las Piedras	Schlacht von Las Piedras	Battaglia di Las Piedras	Batalla de Las Piedras	Batalha de Las Piedras
+ni_san_jacinto	Batalla de San Jacinto	Battle of San Jacinto	Bataille de San Jacinto	Schlacht von San Jacinto	Battaglia di San Jacinto	Batalla de San Jacinto	Batalha de San Jacinto
+ec_pichincha	Batalla del Pichincha	Battle of Pichincha	Bataille de Pichincha	Schlacht von Pichincha	Battaglia di Pichincha	Batalla del Pichincha	Batalha de Pichincha
+pe_angamos	Combate de Angamos	Battle of Angamos	Combat d’Angamos	Seegefecht von Angamos	Battaglia di Angamos	Combate de Angamos	Combate de Angamos
+uy_33	Desembarco de los 33 Orientales	Landing of the Thirty-Three Orientals	Débarquement des Trente-Trois Orientaux	Landung der Dreiunddreißig Orientalen	Sbarco dei Trentatré Orientali	Desembarco de los 33 Orientales	Desembarque dos Trinta e Três Orientais
+br_black	Dia Nacional de Zumbi e da Consciência Negra	Zumbi and Black Awareness Day	Journée de Zumbi et de la conscience noire	Tag von Zumbi und des Schwarzen Bewusstseins	Giornata di Zumbi e della coscienza nera	Día de Zumbi y de la Conciencia Negra	Dia Nacional de Zumbi e da Consciência Negra
+sv_salvador	Divino Salvador del Mundo	Divine Saviour of the World	Divin Sauveur du monde	Göttlicher Erlöser der Welt	Divino Salvatore del Mondo	Divino Salvador del Mundo	Divino Salvador do Mundo
+ar_memory	Día Nacional de la Memoria por la Verdad y la Justicia	Day of Remembrance for Truth and Justice	Journée de la mémoire pour la vérité et la justice	Gedenktag für Wahrheit und Gerechtigkeit	Giornata della memoria per la verità e la giustizia	Día Nacional de la Memoria por la Verdad y la Justicia	Dia da Memória pela Verdade e Justiça
+ni_peace	Día Nacional de la Reconciliación y la Paz	Day of Reconciliation and Peace	Journée de la réconciliation et de la paix	Tag der Versöhnung und des Friedens	Giornata della riconciliazione e della pace	Día Nacional de la Reconciliación y la Paz	Dia da Reconciliação e da Paz
+cl_indigenous	Día Nacional de los Pueblos Indígenas	Indigenous Peoples Day	Journée des peuples autochtones	Tag der indigenen Völker	Giornata dei popoli indigeni	Día Nacional de los Pueblos Indígenas	Dia dos Povos Indígenas
+pa_colon	Día de Colón|Día de Colón (lunes)	Colón Day	Fête de Colón	Tag von Colón	Giornata di Colón	Día de Colón	Dia de Colón
+do_duarte	Día de Duarte	Duarte Day	Jour de Duarte	Duarte-Tag	Giorno di Duarte	Día de Duarte	Dia de Duarte
+pa_mourning	Día de Duelo Nacional	National Day of Mourning	Journée de deuil national	Nationaler Trauertag	Giornata di lutto nazionale	Día de Duelo Nacional	Dia de Luto Nacional
+cr_santamaria	Día de Juan Santamaría	Juan Santamaría Day	Jour de Juan Santamaría	Juan-Santamaría-Tag	Giornata di Juan Santamaría	Día de Juan Santamaría	Dia de Juan Santamaría
+cr_army	Día de la Abolición del Ejército	Army Abolition Day	Journée de l’abolition de l’armée	Tag der Abschaffung der Armee	Giornata dell’abolizione dell’esercito	Día de la Abolición del Ejército	Dia da Abolição do Exército
+pe_air	Día de la Fuerza Aérea del Perú	Peruvian Air Force Day	Journée de l’armée de l’air péruvienne	Tag der peruanischen Luftwaffe	Giornata dell’aeronautica peruviana	Día de la Fuerza Aérea del Perú	Dia da Força Aérea do Peru
+cr_afro	Día de la Persona Negra y la Cultura Afrocostarricense	Day of Black People and Afro-Costa Rican Culture	Journée des personnes noires et de la culture afro-costaricienne	Tag der Schwarzen und der afro-costa-ricanischen Kultur	Giornata delle persone nere e della cultura afro-costaricana	Día de la Persona Negra y la Cultura Afrocostarricense	Dia das Pessoas Negras e da Cultura Afro-Costarriquenha
+raza	Día de la Raza	Columbus Day (Día de la Raza)	Jour de Christophe Colomb (Día de la Raza)	Kolumbus-Tag (Día de la Raza)	Giorno di Colombo (Día de la Raza)	Día de la Raza	Dia de Colombo (Día de la Raza)
+ve_resistance	Día de la Resistencia Indígena	Day of Indigenous Resistance	Journée de la résistance autochtone	Tag des indigenen Widerstands	Giornata della resistenza indigena	Día de la Resistencia Indígena	Dia da Resistência Indígena
+do_restoration	Día de la Restauración	Restoration Day	Jour de la Restauration	Tag der Restauration	Giorno della Restaurazione	Día de la Restauración	Dia da Restauração
+revolution	Día de la Revolución	Revolution Day	Jour de la Révolution	Tag der Revolution	Giorno della Rivoluzione	Día de la Revolución	Dia da Revolução
+ar_may	Día de la Revolución de Mayo	May Revolution Day	Révolution de Mai	Tag der Mairevolution	Rivoluzione di maggio	Día de la Revolución de Mayo	Revolução de Maio
+ar_sovereignty	Día de la Soberanía Nacional	National Sovereignty Day	Journée de la souveraineté nationale	Tag der nationalen Souveränität	Giornata della sovranità nazionale	Día de la Soberanía Nacional	Dia da Soberania Nacional
+americas	Día de las Américas	Day of the Americas	Journée des Amériques	Tag der Amerikas	Giornata delle Americhe	Día de las Américas	Dia das Américas
+cl_navy	Día de las Glorias Navales	Navy Day	Journée de la Marine	Tag der Marine	Giornata della Marina	Día de las Glorias Navales	Dia da Marinha
+cl_army	Día de las Glorias del Ejército	Army Day	Journée de l’Armée	Tag der Armee	Giornata dell’Esercito	Día de las Glorias del Ejército	Dia do Exército
+gt_army	Día del Ejército	Army Day	Journée de l’Armée	Tag der Armee	Giornata dell’Esercito	Día del Ejército	Dia do Exército
+cl_evangelical	Día de las Iglesias Evangélicas y Protestantes	Evangelical and Protestant Churches Day	Journée des Églises évangéliques et protestantes	Tag der evangelischen und protestantischen Kirchen	Giornata delle Chiese evangeliche e protestanti	Día de las Iglesias Evangélicas y Protestantes	Dia das Igrejas Evangélicas e Protestantes
+py_heroes	Día de los Héroes	Heroes’ Day	Jour des Héros	Tag der Helden	Giorno degli Eroi	Día de los Héroes	Dia dos Heróis
+pa_martyrs	Día de los Mártires	Martyrs’ Day	Jour des Martyrs	Tag der Märtyrer	Giorno dei Martiri	Día de los Mártires	Dia dos Mártires
+ar_diversity	Día del Respeto a la Diversidad Cultural	Day of Respect for Cultural Diversity	Journée du respect de la diversité culturelle	Tag des Respekts vor der kulturellen Vielfalt	Giornata del rispetto della diversità culturale	Día del Respeto a la Diversidad Cultural	Dia do Respeito pela Diversidade Cultural
+ar_malvinas	Día del Veterano y de los Caídos en la Guerra de Malvinas	Malvinas War Veterans and Fallen Day	Journée des vétérans et des morts de la guerre des Malouines	Tag der Veteranen und Gefallenen des Falklandkriegs	Giornata dei veterani e dei caduti della guerra delle Malvine	Día del Veterano y de los Caídos en la Guerra de Malvinas	Dia dos Veteranos e Caídos na Guerra das Malvinas
+cl_two_worlds	Encuentro de Dos Mundos	Meeting of Two Worlds	Rencontre de deux mondes	Begegnung zweier Welten	Incontro di due mondi	Encuentro de Dos Mundos	Encontro de Dois Mundos
+national_holidays	Fiestas Patrias	National Holidays	Fêtes patriotiques	Nationalfeiertage	Feste patrie	Fiestas Patrias	Festas Pátrias
+py_asuncion	Fundación de Asunción	Founding of Asunción	Fondation d’Asunción	Gründung von Asunción	Fondazione di Asunción	Fundación de Asunción	Fundação de Assunção
+co_cartagena	Independencia de Cartagena	Independence of Cartagena	Indépendance de Carthagène	Unabhängigkeit von Cartagena	Indipendenza di Cartagena	Independencia de Cartagena	Independência de Cartagena
+ec_cuenca	Independencia de Cuenca	Independence of Cuenca	Indépendance de Cuenca	Unabhängigkeit von Cuenca	Indipendenza di Cuenca	Independencia de Cuenca	Independência de Cuenca
+ec_guayaquil	Independencia de Guayaquil	Independence of Guayaquil	Indépendance de Guayaquil	Unabhängigkeit von Guayaquil	Indipendenza di Guayaquil	Independencia de Guayaquil	Independência de Guayaquil
+pa_spain	Independencia de Panamá de España|Independencia de Panamá de España (lunes)	Independence from Spain	Indépendance vis-à-vis de l’Espagne	Unabhängigkeit von Spanien	Indipendenza dalla Spagna	Independencia de Panamá de España	Independência de Espanha
+uy_artigas	Natalicio de Artigas	Birth of Artigas	Naissance d’Artigas	Geburtstag von Artigas	Nascita di Artigas	Natalicio de Artigas	Nascimento de Artigas
+mx_juarez	Natalicio de Benito Juárez	Birth of Benito Juárez	Naissance de Benito Juárez	Geburtstag von Benito Juárez	Nascita di Benito Juárez	Natalicio de Benito Juárez	Nascimento de Benito Juárez
+ve_bolivar	Natalicio del Libertador	Birth of the Liberator (Simón Bolívar)	Naissance du Libérateur (Simón Bolívar)	Geburtstag des Befreiers (Simón Bolívar)	Nascita del Liberatore (Simón Bolívar)	Natalicio del Libertador	Nascimento do Libertador (Simón Bolívar)
+br_aparecida	Nossa Senhora Aparecida	Our Lady of Aparecida	Notre-Dame d’Aparecida	Unsere Liebe Frau von Aparecida	Nostra Signora di Aparecida	Nuestra Señora Aparecida	Nossa Senhora Aparecida
+do_altagracia	Nuestra Señora de la Altagracia	Our Lady of Altagracia	Notre-Dame de l’Altagracia	Unsere Liebe Frau von Altagracia	Nostra Signora di Altagracia	Nuestra Señora de la Altagracia	Nossa Senhora da Altagracia
+mercedes	Nuestra Señora de las Mercedes	Our Lady of Mercy	Notre-Dame de la Merci	Unsere Liebe Frau von der Gnade	Nostra Signora della Mercede	Nuestra Señora de las Mercedes	Nossa Senhora das Mercês
+ar_san_martin	Paso a la Inmortalidad del General José de San Martín	General José de San Martín Day	Hommage au général José de San Martín	Gedenktag für General José de San Martín	Giornata del generale José de San Martín	Paso a la Inmortalidad del General José de San Martín	Dia do General José de San Martín
+ar_belgrano	Paso a la Inmortalidad del General Manuel Belgrano	General Manuel Belgrano Day (Flag Day)	Hommage au général Manuel Belgrano (jour du drapeau)	Gedenktag für General Manuel Belgrano (Flaggentag)	Giornata del generale Manuel Belgrano (festa della bandiera)	Paso a la Inmortalidad del General Manuel Belgrano	Dia do General Manuel Belgrano (Dia da Bandeira)
+ar_guemes	Paso a la Inmortalidad del General Martín Güemes	General Martín Güemes Day	Hommage au général Martín Güemes	Gedenktag für General Martín Güemes	Giornata del generale Martín Güemes	Paso a la Inmortalidad del General Martín Güemes	Dia do General Martín Güemes
+py_chaco	Paz del Chaco	Chaco Peace Day	Paix du Chaco	Frieden des Chaco	Pace del Chaco	Paz del Chaco	Paz do Chaco
+first_cry	Primer Grito de Independencia	First Cry of Independence	Premier cri d’indépendance	Erster Unabhängigkeitsruf	Primo grido d’indipendenza	Primer Grito de Independencia	Primeiro Grito de Independência
+br_republic	Proclamação da República	Proclamation of the Republic	Proclamation de la République	Ausrufung der Republik	Proclamazione della Repubblica	Proclamación de la República	Proclamação da República
+sacred_heart	Sagrado Corazón	Sacred Heart	Sacré-Cœur	Herz-Jesu-Fest	Sacro Cuore	Sagrado Corazón	Sagrado Coração
+pe_rosa	Santa Rosa de Lima	St Rose of Lima	Sainte-Rose de Lima	Rosa von Lima	Santa Rosa da Lima	Santa Rosa de Lima	Santa Rosa de Lima
+uy_tourism	Semana de Turismo	Tourism Week	Semaine du tourisme	Tourismuswoche	Settimana del turismo	Semana de Turismo	Semana do Turismo
+pa_separation	Separación de Panamá de Colombia	Separation from Colombia	Séparation d’avec la Colombie	Trennung von Kolumbien	Separazione dalla Colombia	Separación de Panamá de Colombia	Separação da Colômbia
+br_tiradentes	Tiradentes	Tiradentes Day	Jour de Tiradentes	Tiradentes-Tag	Giorno di Tiradentes	Día de Tiradentes	Tiradentes
+py_caacupe	Virgen de Caacupé	Our Lady of Caacupé	Notre-Dame de Caacupé	Unsere Liebe Frau von Caacupé	Vergine di Caacupé	Virgen de Caacupé	Virgem de Caacupé
+cr_angeles	Virgen de los Ángeles	Our Lady of the Angels	Notre-Dame des Anges	Unsere Liebe Frau von den Engeln	Vergine degli Angeli	Virgen de los Ángeles	Virgem dos Anjos
+carmen	Virgen del Carmen	Our Lady of Mount Carmel	Notre-Dame du Mont-Carmel	Unsere Liebe Frau vom Berge Karmel	Madonna del Carmine	Virgen del Carmen	Nossa Senhora do Carmo

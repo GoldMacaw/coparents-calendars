@@ -15,7 +15,7 @@ def school(name, start, end, places=(), groups=(), comment=None):
 
 
 def region(**changes):
-    value = {"code": "CH-XX", "names": {l: "X" for l in tool.LANGUAGES}, "local": [], "missing": [], "indicative": False,
+    value = {"code": "CH-XX", "source": "official", "names": {l: "X" for l in tool.LANGUAGES}, "local": [], "missing": [], "indicative": False,
              "periods": [["autumn", "2026-10-10", "2026-10-25"], ["christmas", "2026-12-24", "2027-01-10"],
                          ["summer", "2027-07-03", "2027-08-22"]],
              "days": [[f"2027-0{month}-01", "x", 0] for month in range(1, 8)]}
@@ -23,10 +23,17 @@ def region(**changes):
 
 
 def bundle(*regions):
-    return {"schema": tool.SCHEMA, "names": {"x": {}}, "regions": list(regions), "postcodes": []}
+    return {"schema": tool.SCHEMA, "sources": [{"id": "official"}], "names": {"x": {}}, "regions": list(regions), "postcodes": []}
 
 
 class Sources(unittest.TestCase):
+    def test_afternoon_only_and_country_without_list(self):
+        rows = [{"region": "IS", "date": "2027-12-24", "name": "christmas_eve", "part": "pm"},
+                {"region": "IS", "date": "2027-12-25", "name": "christmas", "part": ""}]
+        names = {"Christmas": "christmas", "Christmas Eve": "christmas_eve"}
+        self.assertEqual(tool.manual_days(rows, ["IS"], names), [["2027-12-24", "christmas_eve", 1], ["2027-12-25", "christmas", 0]])
+        self.assertEqual(tool.manual_days(rows, [], names), [])
+
     def test_manual_days_of_an_island_count_for_part_of_the_region(self):
         rows = [{"region": "ES", "date": "2027-01-01", "name": "new_year"}, {"region": "ES-CN", "date": "2027-03-25", "name": "Jueves Santo"},
                 {"region": "ES-CN-TENERIFE", "date": "2027-02-02", "name": "Fiesta insular"}, {"region": "ES-AN", "date": "2027-03-01", "name": "x"}]
@@ -82,6 +89,19 @@ class Checks(unittest.TestCase):
         periods = region()["periods"][:2]
         self.assertTrue(tool.check(bundle(region(periods=periods))))
         self.assertEqual(tool.check(bundle(region(periods=periods, missing=["summer"]))), [])
+
+    def test_other_hemisphere_and_orthodox_christmas(self):
+        # Chili : année de mars à décembre, pas de Noël ni d'été au milieu de l'année.
+        chile = region(code="CL-VS", periods=[["winter", "2027-07-05", "2027-07-16"]])
+        self.assertEqual(tool.check(bundle(chile)), [])
+        self.assertTrue(tool.check(bundle(region(code="CL-VS", periods=[]))))
+        bogota = region(code="CO-DC", periods=[["christmas", "2027-11-29", "2028-01-10"]])
+        self.assertEqual(tool.check(bundle(bogota)), [])
+        serbia = region(code="RS", periods=[["christmas", "2026-12-31", "2027-01-15"], ["summer", "2027-06-14", "2027-08-31"]])
+        self.assertEqual(tool.check(bundle(serbia)), [])
+        early = region(code="RS", periods=[["christmas", "2026-12-20", "2027-01-05"], ["summer", "2027-06-14", "2027-08-31"]])
+        self.assertTrue(tool.check(bundle(early)))
+        self.assertTrue(tool.check(bundle(region(source="nowhere"))))
 
     def test_overlap_length_and_christmas(self):
         base = region()["periods"]

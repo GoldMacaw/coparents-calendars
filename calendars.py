@@ -18,6 +18,16 @@ HERE = pathlib.Path(__file__).resolve().parent
 LANGUAGES = ["en", "fr", "de", "it", "es", "pt-PT"]
 COUNTRIES = ["CH", "DE", "FR", "PT"]  # lus chez OpenHolidays
 MANUAL_COUNTRIES = ["AT", "BE", "ES", "GB", "IT", "LU", "NL"]  # relevés à la main : manual.tsv et public.tsv
+# Pays où les vacances d'automne sont la règle ; ailleurs seuls Noël et l'été sont attendus.
+AUTUMN = ["AT", "BE", "CH", "DE", "FR", "GB", "LU", "NL", "PT"]
+# Année scolaire de mars à décembre : ni Noël ni été au milieu, les vacances de fin d'année commencent fin novembre.
+CALENDAR_YEAR = ["CL", "CO", "CR", "PE", "UY"]
+# Vacances d'hiver autour du Nouvel An et du Noël orthodoxe (7 janvier), parfois tout janvier.
+ORTHODOX = ["ME", "MK", "RS"]
+# Pays où une courte pause (deux ou trois jours) porte le nom d'une période de vacances.
+SHORT_BREAKS = ["BG", "DE", "GB", "IE", "RS"]
+# Pays dont aucune liste officielle de jours fériés n'a pu être réutilisée.
+NO_PUBLIC_HOLIDAYS = ["AL", "ME", "MK"]
 KINDS = ["autumn", "christmas", "winter", "carnival", "easter", "spring", "ascension", "pentecost", "summer", "break", "day"]
 START = datetime.date(2026, 8, 1)
 SCHEMA = 1
@@ -46,6 +56,50 @@ SOURCES = [
     {"id": "rijksoverheid", "name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl", "licence": "CC0"},
     {"id": "be-vlg", "name": "Vlaamse overheid, vlaanderen.be", "url": "https://www.vlaanderen.be", "licence": ""},
     {"id": "be", "name": "SPF Emploi, Travail et Concertation sociale, jours fériés", "url": "https://emploi.belgique.be", "licence": ""},
+    # Reste de l'Europe et Amérique latine : textes officiels, que la loi de chaque pays exclut du droit d'auteur,
+    # sauf mention d'une licence.
+    {"id": "ee", "name": "Riigi Teataja", "url": "https://www.riigiteataja.ee", "licence": ""},
+    {"id": "lv", "name": "Latvijas Vēstnesis, likumi.lv", "url": "https://likumi.lv", "licence": ""},
+    {"id": "lt", "name": "Lietuvos Respublikos švietimo, mokslo ir sporto ministerija; Darbo kodeksas", "url": "https://www.e-tar.lt", "licence": ""},
+    {"id": "pl", "name": "Źródło: gov.pl", "url": "https://www.gov.pl/web/edukacja", "licence": "CC BY-SA 4.0"},
+    {"id": "cz", "name": "Sbírka zákonů, e-Sbírka", "url": "https://e-sbirka.gov.cz", "licence": ""},
+    {"id": "hu", "name": "Nemzeti Jogszabálytár", "url": "https://njt.jog.gov.hu", "licence": ""},
+    {"id": "hr", "name": "Narodne novine", "url": "https://narodne-novine.nn.hr", "licence": ""},
+    {"id": "si", "name": "Republika Slovenija, gov.si", "url": "https://www.gov.si", "licence": ""},
+    {"id": "ro", "name": "Ministerul Educației, Ordinul 3194/2026; Codul muncii", "url": "https://www.edu.ro", "licence": ""},
+    {"id": "bg", "name": "Министерство на образованието и науката; Кодекс на труда", "url": "https://www.mon.bg", "licence": ""},
+    {"id": "rs", "name": "Министарство просвете; Закон о државним и другим празницима", "url": "https://prosveta.gov.rs", "licence": ""},
+    {"id": "me", "name": "Službeni list Crne Gore", "url": "https://www.sluzbenilist.me", "licence": ""},
+    {"id": "mk", "name": "Министерство за образование и наука", "url": "https://mon.gov.mk", "licence": ""},
+    {"id": "al", "name": "Ministria e Arsimit dhe Sportit", "url": "https://arsimi.gov.al", "licence": ""},
+    {"id": "gr", "name": "Ελληνική Δημοκρατία, Π.Δ. 79/2017 και ν. 4808/2021", "url": "https://ypergasias.gov.gr", "licence": ""},
+    {"id": "ie", "name": "Source: Department of Education, Ireland", "url": "https://www.gov.ie/en/department-of-education/",
+     "licence": "Re-use of Public Sector Information"},
+    {"id": "oireachtas", "name": "Public holidays in Ireland: © Houses of the Oireachtas", "url": "https://www.oireachtas.ie",
+     "licence": "CC BY 4.0"},
+    {"id": "dk", "name": "Retsinformation", "url": "https://www.retsinformation.dk", "licence": ""},
+    {"id": "no", "name": "Lovdata", "url": "https://lovdata.no", "licence": ""},
+    {"id": "se", "name": "Sveriges riksdag, Svensk författningssamling", "url": "https://www.riksdagen.se", "licence": ""},
+    {"id": "finlex", "name": "Finlex", "url": "https://www.finlex.fi", "licence": "CC BY 4.0"},
+    {"id": "is", "name": "Alþingi, lagasafn", "url": "https://www.althingi.is", "licence": ""},
+    {"id": "sk", "name": "Slov-Lex", "url": "https://www.slov-lex.sk", "licence": ""},
+    {"id": "mx", "name": "Diario Oficial de la Federación", "url": "https://dof.gob.mx", "licence": ""},
+    {"id": "do", "name": "Ministerio de Educación de la República Dominicana", "url": "https://ministeriodeeducacion.gob.do", "licence": ""},
+    {"id": "ve", "name": "Ministerio del Poder Popular para la Educación", "url": "https://www.mppe.gob.ve", "licence": ""},
+    {"id": "ec", "name": "Ministerio de Educación del Ecuador; Código del Trabajo", "url": "https://educacion.gob.ec", "licence": ""},
+    {"id": "cr", "name": "Ministerio de Educación Pública de Costa Rica", "url": "https://www.mep.go.cr", "licence": ""},
+    {"id": "pe", "name": "Ministerio de Educación del Perú; El Peruano", "url": "https://www.gob.pe/minedu", "licence": ""},
+    {"id": "uy", "name": "ANEP; IMPO, Uruguay", "url": "https://www.impo.com.uy", "licence": ""},
+    {"id": "cl", "name": "Ministerio de Educación de Chile; Biblioteca del Congreso Nacional", "url": "https://www.mineduc.cl", "licence": ""},
+    {"id": "co", "name": "Secretaría de Educación de Bogotá; Función Pública", "url": "https://www.educacionbogota.edu.co", "licence": ""},
+    {"id": "ar", "name": "Fuente: argentina.gob.ar", "url": "https://www.argentina.gob.ar", "licence": "CC BY 4.0"},
+    {"id": "br", "name": "Presidência da República, Planalto", "url": "https://www.planalto.gov.br", "licence": ""},
+    {"id": "gt", "name": "Congreso de la República de Guatemala", "url": "https://www.congreso.gob.gt", "licence": ""},
+    {"id": "hn", "name": "Congreso Nacional de Honduras", "url": "https://www.congresonacional.hn", "licence": ""},
+    {"id": "ni", "name": "Asamblea Nacional de Nicaragua", "url": "https://www.asamblea.gob.ni", "licence": ""},
+    {"id": "sv", "name": "Asamblea Legislativa de El Salvador", "url": "https://www.asamblea.gob.sv", "licence": ""},
+    {"id": "pa", "name": "Asamblea Nacional de Panamá", "url": "https://www.asamblea.gob.pa", "licence": ""},
+    {"id": "py", "name": "Congreso Nacional del Paraguay", "url": "https://www.congreso.gov.py", "licence": ""},
     {"id": "postcodes", "name": "OpenPLZ API (OpenStreetMap), swisstopo", "url": "https://www.openplzapi.org", "licence": "ODbL 1.0"},
 ]
 
@@ -168,6 +222,8 @@ def french_periods(items, zone):
 def manual_days(rows, codes, names):
     """Jours fériés relevés à la main. Un code plus précis que la région (une île des Canaries) ne vaut que pour une partie."""
     days = {}
+    if not codes:
+        return []  # Albanie, Macédoine du Nord, Monténégro : aucune liste officielle réutilisable
     for row in rows:
         place = row["region"]
         own = place in codes
@@ -177,7 +233,8 @@ def manual_days(rows, codes, names):
         identifier = row["name"] if row["name"] in names.values() else names.get(row["name"])
         if identifier is None:
             raise Invalid(f"jour férié inconnu « {row['name']} » ({place})")
-        mark = 0 if own else 2
+        # « pm » : férié l'après-midi seulement (24 et 31 décembre en Islande et au Guatemala).
+        mark = 2 if not own else 1 if row.get("part") == "pm" else 0
         days[(row["date"], identifier)] = min(mark, days.get((row["date"], identifier), 2))
     return [[day, identifier, mark] for (day, identifier), mark in sorted(days.items())]
 
@@ -262,8 +319,11 @@ def check(data):
     if data["schema"] != SCHEMA:
         problems.append(f"schéma {data['schema']}")
     problems += [f"{code} : en double" for code in sorted({c for c in codes if codes.count(c) > 1})]
+    known = {source["id"] for source in data["sources"]}
     for region in data["regions"]:
         code, last = region["code"], None
+        if region["source"] not in known:
+            problems.append(f"{code} : source inconnue « {region['source']} »")
         waived = set(region["local"]) | set(region["missing"])
         problems += [f"{code} : nom manquant en {l}" for l in LANGUAGES if not region["names"].get(l)]
         for kind, start, end in region["periods"]:
@@ -271,9 +331,13 @@ def check(data):
             if kind not in KINDS or not 1 <= length <= 110:
                 problems.append(f"{code} : {kind} {start} {end} ({length} jours)")
             if kind in ("autumn", "christmas", "easter", "spring", "summer", "winter") and length < 4 and not (
-                    kind == "easter" and length == 4) and code[:2] not in ("DE", "GB") and not (kind == "winter" and length >= 3):
+                    kind == "easter" and length == 4) and code[:2] not in SHORT_BREAKS and not (kind == "winter" and length >= 3):
                 problems.append(f"{code} : {kind} {start} trop court ({length} jours)")
-            if kind == "christmas" and not (start <= f"{start[:4]}-12-28" <= end and start[5:] >= "12-05"):
+            if kind == "christmas" and code[:2] in ORTHODOX:
+                if not start <= f"{int(end[:4])}-01-07" <= end:
+                    problems.append(f"{code} : Noël orthodoxe hors de {start} {end}")
+            elif kind == "christmas" and not (start <= f"{start[:4]}-12-28" <= end and (
+                    start[5:] >= "12-05" or code[:2] in CALENDAR_YEAR and start[5:] >= "11-15")):
                 problems.append(f"{code} : Noël hors de {start} {end}")
             if last and start <= last[2] and kind != "day" and last[0] != "day":
                 problems.append(f"{code} : {last[0]} et {kind} se chevauchent le {start}")
@@ -282,14 +346,20 @@ def check(data):
         if "*" not in waived:
             first = [kind for kind, start, end in region["periods"] if "2026-09-01" <= start <= "2027-08-31"]
             # Ni l'Italie ni l'Espagne n'ont de vacances d'automne.
-            for kind in ("christmas", "summer") if code[:2] in ("IT", "ES") else ("autumn", "christmas", "summer"):
+            expected = () if code[:2] in CALENDAR_YEAR else ("autumn", "christmas", "summer") if code[:2] in AUTUMN else (
+                "christmas", "summer")
+            if code[:2] in ORTHODOX:
+                expected = ("summer",)  # Noël ou hiver : l'un des deux couvre le 7 janvier
+            if code[:2] in CALENDAR_YEAR and not region["periods"]:
+                problems.append(f"{code} : aucune période")
+            for kind in expected:
                 if kind not in first and kind not in waived:
                     problems.append(f"{code} : pas de « {kind} » en 2026-2027")
         for day, name, _ in region["days"]:
             datetime.date.fromisoformat(day)
             if name not in data["names"]:
                 problems.append(f"{code} : jour férié sans nom « {name} »")
-        if len([day for day in region["days"] if day[0][:4] == "2027"]) < 7:
+        if len([day for day in region["days"] if day[0][:4] == "2027"]) < 7 and code[:2] not in NO_PUBLIC_HOLIDAYS:
             problems.append(f"{code} : trop peu de jours fériés en 2027")
     for country, first, last, targets in data["postcodes"]:
         problems += [f"code postal {country} {first} : région inconnue {t}" for t in targets
