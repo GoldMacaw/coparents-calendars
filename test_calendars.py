@@ -27,6 +27,13 @@ def bundle(*regions):
 
 
 class Sources(unittest.TestCase):
+    def test_manual_days_of_an_island_count_for_part_of_the_region(self):
+        rows = [{"region": "ES", "date": "2027-01-01", "name": "new_year"}, {"region": "ES-CN", "date": "2027-03-25", "name": "Jueves Santo"},
+                {"region": "ES-CN-TENERIFE", "date": "2027-02-02", "name": "Fiesta insular"}, {"region": "ES-AN", "date": "2027-03-01", "name": "x"}]
+        names = {"Jueves Santo": "maundy_thursday", "Fiesta insular": "island_es", "New Year's Day": "new_year"}
+        self.assertEqual(tool.manual_days(rows, ["ES", "ES-CN"], names), [
+            ["2027-01-01", "new_year", 0], ["2027-02-02", "island_es", 2], ["2027-03-25", "maundy_thursday", 0]])
+
     def test_french_return_day_is_not_a_holiday(self):
         rows = [{"zones": "Zone A", "population": "-", "description": "Vacances de Noël",
                  "start_date": "2026-12-18T23:00:00+00:00", "end_date": "2027-01-03T23:00:00+00:00"},
@@ -93,7 +100,7 @@ class Checks(unittest.TestCase):
         data = tool.json.loads(BUNDLE.read_text(encoding="utf-8"))
         self.assertEqual(tool.check(data), [])
         self.assertEqual(tool.text(data), BUNDLE.read_text(encoding="utf-8"))
-        self.assertEqual({region["code"][:2] for region in data["regions"]}, set(tool.COUNTRIES))
+        self.assertEqual({region["code"][:2] for region in data["regions"]}, set(tool.COUNTRIES + tool.MANUAL_COUNTRIES))
 
     def test_postcode_ranges(self):
         self.assertEqual(tool.ranges({"1000": {"A"}, "1005": {"A"}, "1006": {"B", "A"}}),

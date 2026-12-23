@@ -8,6 +8,7 @@
 
 regions.tsv    une ligne par région : source, lien officiel, périodes fixées par les communes, noms
 manual.tsv     dates relevées à la main sur les pages officielles. Une région présente ici ne lit pas OpenHolidays
+public.tsv     jours fériés relevés à la main (Italie, Royaume-Uni, Espagne) : identifiant de names.tsv ou nom d'origine
 names.tsv      noms des jours fériés en six langues
 corrections.tsv  erreurs constatées dans une source ouverte
 """
@@ -15,7 +16,8 @@ import csv, datetime, json, pathlib, re, sys, urllib.request, zoneinfo
 
 HERE = pathlib.Path(__file__).resolve().parent
 LANGUAGES = ["en", "fr", "de", "it", "es", "pt-PT"]
-COUNTRIES = ["CH", "DE", "FR", "PT"]
+COUNTRIES = ["CH", "DE", "FR", "PT"]  # lus chez OpenHolidays
+MANUAL_COUNTRIES = ["ES", "GB", "IT"]  # relevés à la main : manual.tsv et public.tsv
 KINDS = ["autumn", "christmas", "winter", "carnival", "easter", "spring", "ascension", "pentecost", "summer", "break", "day"]
 START = datetime.date(2026, 8, 1)
 SCHEMA = 1
@@ -26,6 +28,19 @@ SOURCES = [
     {"id": "official", "name": "Official pages of each canton or region", "url": "", "licence": ""},
     {"id": "openholidays", "name": "OpenHolidays API", "url": "https://www.openholidaysapi.org", "licence": "ODbL 1.0"},
     {"id": "education", "name": "Ministère de l’Éducation nationale", "url": "https://data.education.gouv.fr", "licence": "Licence Ouverte 2.0"},
+    {"id": "mim", "name": "Fonte: Ministero dell’Istruzione e del Merito", "url": "https://www.mim.gov.it", "licence": "CC BY 3.0"},
+    {"id": "ogl", "name": "GOV.UK, Welsh Government, Department of Education (Northern Ireland)", "url": "https://www.gov.uk/bank-holidays",
+     "licence": "Contains public sector information licensed under the Open Government Licence v3.0."},
+    {"id": "boe", "name": "Fuente: Agencia Estatal Boletín Oficial del Estado", "url": "https://www.boe.es", "licence": "Días festivos 2027"},
+    {"id": "es-an", "name": "Información obtenida del Portal de la Junta de Andalucía", "url": "https://www.juntadeandalucia.es", "licence": "CC BY 3.0"},
+    {"id": "es-cl", "name": "Junta de Castilla y León, calendario escolar 2026-2027", "url": "https://www.educa.jcyl.es", "licence": "CC BY 4.0"},
+    {"id": "es-ga", "name": "Fonte: Xunta de Galicia, calendario escolar 2026-2027", "url": "https://www.xunta.gal", "licence": ""},
+    {"id": "es-ct", "name": "Font: Generalitat de Catalunya, Ordre EDF/66/2026", "url": "https://educacio.gencat.cat", "licence": ""},
+    {"id": "es-cm", "name": "Fuente: Junta de Comunidades de Castilla-La Mancha, DOCM 3 de junio de 2026", "url": "https://docm.jccm.es", "licence": ""},
+    {"id": "es-cn", "name": "Fuente: Gobierno de Canarias, BOC 2026/061", "url": "https://www.gobiernodecanarias.org", "licence": ""},
+    {"id": "es-ri", "name": "Fuente: Gobierno de La Rioja, Resolución 34/2026, BOR 16 de abril de 2026", "url": "https://web.larioja.org", "licence": ""},
+    {"id": "es-ml", "name": "Fuente: Ministerio de Educación, Formación Profesional y Deportes, calendario escolar de Melilla 2026-2027",
+     "url": "https://www.educacionfpydeportes.gob.es", "licence": ""},
     {"id": "postcodes", "name": "OpenPLZ API (OpenStreetMap), swisstopo", "url": "https://www.openplzapi.org", "licence": "ODbL 1.0"},
 ]
 
@@ -145,6 +160,23 @@ def french_periods(items, zone):
     return periods
 
 
+def manual_days(rows, codes, names):
+    """Jours fériés relevés à la main. Un code plus précis que la région (une île des Canaries) ne vaut que pour une partie."""
+    days = {}
+    for row in rows:
+        place = row["region"]
+        own = place in codes
+        partial = place.startswith(codes[-1] + "-")  # « ES,ES-CN » : seules les îles des Canaries comptent
+        if not own and not partial:
+            continue
+        identifier = row["name"] if row["name"] in names.values() else names.get(row["name"])
+        if identifier is None:
+            raise Invalid(f"jour férié inconnu « {row['name']} » ({place})")
+        mark = 0 if own else 2
+        days[(row["date"], identifier)] = min(mark, days.get((row["date"], identifier), 2))
+    return [[day, identifier, mark] for (day, identifier), mark in sorted(days.items())]
+
+
 def public_days(items, codes, names, country, corrections):
     """Jours fériés d'une région : [jour, nom, marque]. Marque 1 : après-midi seulement ; 2 : une partie de la région."""
     days = {}
@@ -179,13 +211,15 @@ def build(folder, today, previous=None):
         labels[row["id"]] = {language: row[language] for language in LANGUAGES}
         for source in row["source"].split("|"):
             names[source] = row["id"]
+    public = table("public.tsv")
     corrections = {(r["country"], r["source_name"], r["wrong"]): r["right"] for r in table("corrections.tsv")}
     regions, used = [], set()
     for row in table("regions.tsv"):
         code, country = row["code"], row["code"][:2]
         origin, _, selector = row["source"].partition(":")
         if origin == "manual":
-            periods, source, checked = manual.pop(code), "official", row["checked"]
+            # « manual:mim » : la source à citer ; une région sans calendrier publié n'a que ses jours fériés.
+            periods, source, checked = manual.pop(code, []), selector or "official", row["checked"]
         elif origin == "oh":
             periods, source, checked = open_periods(raw[f"{country}-school"], selector), "openholidays", str(today)
         elif origin == "fr":
@@ -197,7 +231,10 @@ def build(folder, today, previous=None):
                    for kind, start, end in periods]
         # Un jour isolé (pont, rattrapage) n'est pas une période de vacances à partager.
         periods = sorted({(start, end, "day" if start == end else kind) for kind, start, end in periods if end >= str(START)})
-        days = public_days(raw[f"{country}-public"], listed(row["public"]), names, country, corrections)
+        if country in COUNTRIES:
+            days = public_days(raw[f"{country}-public"], listed(row["public"]), names, country, corrections)
+        else:
+            days = manual_days(public, listed(row["public"]), names)
         used |= {day[1] for day in days}
         region = {"code": code, "names": {language: row[language] for language in LANGUAGES}, "source": source,
                   "url": row["url"], "checked": checked, "local": listed(row["local"]), "missing": listed(row["missing"]),
@@ -229,7 +266,7 @@ def check(data):
             if kind not in KINDS or not 1 <= length <= 110:
                 problems.append(f"{code} : {kind} {start} {end} ({length} jours)")
             if kind in ("autumn", "christmas", "easter", "spring", "summer", "winter") and length < 4 and not (
-                    kind == "easter" and length == 4) and code[:2] != "DE" and not (kind == "winter" and length >= 3):
+                    kind == "easter" and length == 4) and code[:2] not in ("DE", "GB") and not (kind == "winter" and length >= 3):
                 problems.append(f"{code} : {kind} {start} trop court ({length} jours)")
             if kind == "christmas" and not (start <= f"{start[:4]}-12-28" <= end and start[5:] >= "12-05"):
                 problems.append(f"{code} : Noël hors de {start} {end}")
@@ -239,7 +276,8 @@ def check(data):
                 last = (kind, start, end)
         if "*" not in waived:
             first = [kind for kind, start, end in region["periods"] if "2026-09-01" <= start <= "2027-08-31"]
-            for kind in ("autumn", "christmas", "summer"):
+            # Ni l'Italie ni l'Espagne n'ont de vacances d'automne.
+            for kind in ("christmas", "summer") if code[:2] in ("IT", "ES") else ("autumn", "christmas", "summer"):
                 if kind not in first and kind not in waived:
                     problems.append(f"{code} : pas de « {kind} » en 2026-2027")
         for day, name, _ in region["days"]:

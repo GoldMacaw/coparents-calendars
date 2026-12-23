@@ -1,0 +1,163 @@
+region	date	name	source
+ES	2027-01-01	new_year	BOE-A-2026-21254
+ES	2027-01-06	epiphany	BOE-A-2026-21254
+ES	2027-03-26	good_friday	BOE-A-2026-21254
+ES	2027-05-01	labour	BOE-A-2026-21254
+ES	2027-10-12	Fiesta Nacional de España	BOE-A-2026-21254
+ES	2027-11-01	all_saints	BOE-A-2026-21254
+ES	2027-12-06	Día de la Constitución	BOE-A-2026-21254
+ES	2027-12-08	immaculate	BOE-A-2026-21254
+ES	2027-12-25	christmas	BOE-A-2026-21254
+ES-AN	2027-03-01	Día de Andalucía	BOE-A-2026-21254
+ES-AN	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-AN	2027-08-16	Lunes siguiente a la Asunción	BOE-A-2026-21254
+ES-AR	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-AR	2027-04-23	San Jorge, Día de Aragón	BOE-A-2026-21254
+ES-AR	2027-08-16	Lunes siguiente a la Asunción	BOE-A-2026-21254
+ES-AS	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-AS	2027-08-16	Lunes siguiente a la Asunción	BOE-A-2026-21254
+ES-AS	2027-09-08	Día de Asturias	BOE-A-2026-21254
+ES-CB	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-CB	2027-07-28	Día de las Instituciones de Cantabria	BOE-A-2026-21254
+ES-CB	2027-09-15	La Bien Aparecida	BOE-A-2026-21254
+ES-CE	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-CE	2027-05-17	Eid al-Adha	BOE-A-2026-21254
+ES-CE	2027-08-05	Nuestra Señora de África	BOE-A-2026-21254
+ES-CL	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-CL	2027-04-23	Día de Castilla y León	BOE-A-2026-21254
+ES-CL	2027-08-16	Lunes siguiente a la Asunción	BOE-A-2026-21254
+ES-CM	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-CM	2027-05-27	corpus_christi	BOE-A-2026-21254
+ES-CM	2027-05-31	Día de Castilla-La Mancha	BOE-A-2026-21254
+ES-CN	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-CN	2027-08-16	Lunes siguiente a la Asunción	BOE-A-2026-21254
+ES-CN-FUERTEVENTURA	2027-09-17	Fiesta insular	BOE-A-2026-21254
+ES-CN-GOMERA	2027-10-04	Fiesta insular	BOE-A-2026-21254
+ES-CN-GRANCANARIA	2027-09-08	Fiesta insular	BOE-A-2026-21254
+ES-CN-HIERRO	2027-09-24	Fiesta insular	BOE-A-2026-21254
+ES-CN-LANZAROTE	2027-09-15	Fiesta insular	BOE-A-2026-21254
+ES-CN-PALMA	2027-08-05	Fiesta insular	BOE-A-2026-21254
+ES-CN-TENERIFE	2027-02-02	Fiesta insular	BOE-A-2026-21254
+ES-CT	2027-03-29	easter_monday	BOE-A-2026-21254
+ES-CT	2027-06-24	Sant Joan	BOE-A-2026-21254
+ES-CT	2027-09-11	Diada Nacional de Catalunya	BOE-A-2026-21254
+ES-EX	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-EX	2027-09-08	Día de Extremadura	BOE-A-2026-21254
+ES-EX	2027-10-11	Fiesta autonómica	BOE-A-2026-21254
+ES-GA	2027-03-19	joseph	BOE-A-2026-21254
+ES-GA	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-GA	2027-05-17	Día das Letras Galegas	BOE-A-2026-21254
+ES-IB	2027-03-01	Dia de les Illes Balears	BOE-A-2026-21254
+ES-IB	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-IB	2027-03-29	easter_monday	BOE-A-2026-21254
+ES-MC	2027-03-19	joseph	BOE-A-2026-21254
+ES-MC	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-MC	2027-06-09	Día de la Región de Murcia	BOE-A-2026-21254
+ES-MD	2027-03-19	joseph	BOE-A-2026-21254
+ES-MD	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-MD	2027-08-16	Lunes siguiente a la Asunción	BOE-A-2026-21254
+ES-ML	2027-03-10	Eid al-Fitr	BOE-A-2026-21254
+ES-ML	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-ML	2027-05-17	Eid al-Adha	BOE-A-2026-21254
+ES-NC	2027-03-19	joseph	BOE-A-2026-21254
+ES-NC	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-NC	2027-03-29	easter_monday	BOE-A-2026-21254
+ES-PV	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-PV	2027-03-29	easter_monday	BOE-A-2026-21254
+ES-PV	2027-10-07	Aniversario del primer Gobierno Vasco	BOE-A-2026-21254
+ES-RI	2027-03-25	Jueves Santo	BOE-A-2026-21254
+ES-RI	2027-03-29	easter_monday	BOE-A-2026-21254
+ES-RI	2027-06-09	Día de La Rioja	BOE-A-2026-21254
+ES-VC	2027-03-19	joseph	BOE-A-2026-21254
+ES-VC	2027-03-29	easter_monday	BOE-A-2026-21254
+ES-VC	2027-10-09	Dia de la Comunitat Valenciana	BOE-A-2026-21254
+GB-ENG	2026-12-25	christmas	gov.uk/bank-holidays
+GB-ENG	2026-12-28	Boxing Day (substitute day)	gov.uk/bank-holidays
+GB-ENG	2027-01-01	new_year	gov.uk/bank-holidays
+GB-ENG	2027-03-26	good_friday	gov.uk/bank-holidays
+GB-ENG	2027-03-29	easter_monday	gov.uk/bank-holidays
+GB-ENG	2027-05-03	Early May bank holiday	gov.uk/bank-holidays
+GB-ENG	2027-05-31	Spring bank holiday	gov.uk/bank-holidays
+GB-ENG	2027-08-30	Summer bank holiday	gov.uk/bank-holidays
+GB-ENG	2027-12-27	Christmas Day (substitute day)	gov.uk/bank-holidays
+GB-ENG	2027-12-28	Boxing Day (substitute day)	gov.uk/bank-holidays
+GB-ENG	2028-01-03	New Year's Day (substitute day)	gov.uk/bank-holidays
+GB-ENG	2028-04-14	good_friday	gov.uk/bank-holidays
+GB-ENG	2028-04-17	easter_monday	gov.uk/bank-holidays
+GB-ENG	2028-05-01	Early May bank holiday	gov.uk/bank-holidays
+GB-ENG	2028-05-29	Spring bank holiday	gov.uk/bank-holidays
+GB-ENG	2028-08-28	Summer bank holiday	gov.uk/bank-holidays
+GB-ENG	2028-12-25	christmas	gov.uk/bank-holidays
+GB-ENG	2028-12-26	christmas_2	gov.uk/bank-holidays
+GB-NIR	2026-12-25	christmas	gov.uk/bank-holidays
+GB-NIR	2026-12-28	Boxing Day (substitute day)	gov.uk/bank-holidays
+GB-NIR	2027-01-01	new_year	gov.uk/bank-holidays
+GB-NIR	2027-03-17	St Patrick's Day	gov.uk/bank-holidays
+GB-NIR	2027-03-26	good_friday	gov.uk/bank-holidays
+GB-NIR	2027-03-29	easter_monday	gov.uk/bank-holidays
+GB-NIR	2027-05-03	Early May bank holiday	gov.uk/bank-holidays
+GB-NIR	2027-05-31	Spring bank holiday	gov.uk/bank-holidays
+GB-NIR	2027-07-12	Battle of the Boyne	gov.uk/bank-holidays
+GB-NIR	2027-08-30	Summer bank holiday	gov.uk/bank-holidays
+GB-NIR	2027-12-27	Christmas Day (substitute day)	gov.uk/bank-holidays
+GB-NIR	2027-12-28	Boxing Day (substitute day)	gov.uk/bank-holidays
+GB-NIR	2028-01-03	New Year's Day (substitute day)	gov.uk/bank-holidays
+GB-NIR	2028-03-17	St Patrick's Day	gov.uk/bank-holidays
+GB-NIR	2028-04-14	good_friday	gov.uk/bank-holidays
+GB-NIR	2028-04-17	easter_monday	gov.uk/bank-holidays
+GB-NIR	2028-05-01	Early May bank holiday	gov.uk/bank-holidays
+GB-NIR	2028-05-29	Spring bank holiday	gov.uk/bank-holidays
+GB-NIR	2028-07-12	Battle of the Boyne	gov.uk/bank-holidays
+GB-NIR	2028-08-28	Summer bank holiday	gov.uk/bank-holidays
+GB-NIR	2028-12-25	christmas	gov.uk/bank-holidays
+GB-NIR	2028-12-26	christmas_2	gov.uk/bank-holidays
+GB-SCT	2026-12-25	christmas	gov.uk/bank-holidays
+GB-SCT	2026-12-28	Boxing Day (substitute day)	gov.uk/bank-holidays
+GB-SCT	2027-01-01	new_year	gov.uk/bank-holidays
+GB-SCT	2027-01-04	2nd January (substitute day)	gov.uk/bank-holidays
+GB-SCT	2027-03-26	good_friday	gov.uk/bank-holidays
+GB-SCT	2027-05-03	Early May bank holiday	gov.uk/bank-holidays
+GB-SCT	2027-05-31	Spring bank holiday	gov.uk/bank-holidays
+GB-SCT	2027-08-02	Summer bank holiday	gov.uk/bank-holidays
+GB-SCT	2027-11-30	St Andrew's Day	gov.uk/bank-holidays
+GB-SCT	2027-12-27	Christmas Day (substitute day)	gov.uk/bank-holidays
+GB-SCT	2027-12-28	Boxing Day (substitute day)	gov.uk/bank-holidays
+GB-SCT	2028-01-03	New Year's Day (substitute day)	gov.uk/bank-holidays
+GB-SCT	2028-01-04	2nd January (substitute day)	gov.uk/bank-holidays
+GB-SCT	2028-04-14	good_friday	gov.uk/bank-holidays
+GB-SCT	2028-05-01	Early May bank holiday	gov.uk/bank-holidays
+GB-SCT	2028-05-29	Spring bank holiday	gov.uk/bank-holidays
+GB-SCT	2028-08-07	Summer bank holiday	gov.uk/bank-holidays
+GB-SCT	2028-11-30	St Andrew's Day	gov.uk/bank-holidays
+GB-SCT	2028-12-25	christmas	gov.uk/bank-holidays
+GB-SCT	2028-12-26	christmas_2	gov.uk/bank-holidays
+GB-WLS	2026-12-25	christmas	gov.uk/bank-holidays
+GB-WLS	2026-12-28	Boxing Day (substitute day)	gov.uk/bank-holidays
+GB-WLS	2027-01-01	new_year	gov.uk/bank-holidays
+GB-WLS	2027-03-26	good_friday	gov.uk/bank-holidays
+GB-WLS	2027-03-29	easter_monday	gov.uk/bank-holidays
+GB-WLS	2027-05-03	Early May bank holiday	gov.uk/bank-holidays
+GB-WLS	2027-05-31	Spring bank holiday	gov.uk/bank-holidays
+GB-WLS	2027-08-30	Summer bank holiday	gov.uk/bank-holidays
+GB-WLS	2027-12-27	Christmas Day (substitute day)	gov.uk/bank-holidays
+GB-WLS	2027-12-28	Boxing Day (substitute day)	gov.uk/bank-holidays
+GB-WLS	2028-01-03	New Year's Day (substitute day)	gov.uk/bank-holidays
+GB-WLS	2028-04-14	good_friday	gov.uk/bank-holidays
+GB-WLS	2028-04-17	easter_monday	gov.uk/bank-holidays
+GB-WLS	2028-05-01	Early May bank holiday	gov.uk/bank-holidays
+GB-WLS	2028-05-29	Spring bank holiday	gov.uk/bank-holidays
+GB-WLS	2028-08-28	Summer bank holiday	gov.uk/bank-holidays
+GB-WLS	2028-12-25	christmas	gov.uk/bank-holidays
+GB-WLS	2028-12-26	christmas_2	gov.uk/bank-holidays
+IT	2026-10-04	San Francesco d'Assisi	MIM
+IT	2026-11-01	all_saints	MIM
+IT	2026-12-08	immaculate	MIM
+IT	2026-12-25	christmas	MIM
+IT	2026-12-26	christmas_2	MIM
+IT	2027-01-01	new_year	MIM
+IT	2027-01-06	epiphany	MIM
+IT	2027-03-28	easter	MIM
+IT	2027-03-29	easter_monday	MIM
+IT	2027-04-25	Liberazione	MIM
+IT	2027-05-01	labour	MIM
+IT	2027-06-02	Festa della Repubblica	MIM
